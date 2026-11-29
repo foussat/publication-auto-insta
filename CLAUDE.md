@@ -55,3 +55,12 @@ Réponds toujours en français, simplement. Il écrit souvent depuis son télép
 - Horaires d'hiver (septembre → février) : du lundi au samedi, 9h-12h / 14h-17h. Été (mars → août) : du lundi au samedi, 8h30-12h / 14h-18h30. (Validé par Franck le 29/11.)
 - Instagram : @alliance_motoculture19_ussac — point de départ le 29/11 : 438 abonnés, 911 abonnements, 721 vues sur 30 jours. Objectif : 1 000 abonnés au 24/12.
 - La bio et les horaires du profil Instagram ne peuvent être modifiés par aucun outil : je donne le texte exact à coller.
+
+## 9. Être trouvé facilement (Franck, 29/11 : « c'est à toi de me faire les propositions, j'ai besoin qu'on me trouve très facilement »)
+- Je n'attends pas qu'il le demande : chaque publication est optimisée pour la recherche locale.
+- 1re ligne de chaque texte : « motoculture » + une ville, en tournant : Brive (19100), Ussac (19270), Donzenac, Objat, Cosnac, Malemort, Allassac, Juillac, Tulle.
+- Lieu (géolocalisation) ajouté à chaque post (Ussac ou Brive).
+- Hashtags : #motoculture #motocultureBrive #Brive #Ussac #Donzenac #Objat #Cosnac #Correze.
+- Profil Instagram proposé (à coller par Franck) : Nom « Alliance Motoculture Brive » ; bio :
+  🔧 Motoculture · Atelier · Pièces / ISEKI · ECHO · TGB · Husqvarna · Stihl / 📍 14 av. de la Gare 19270 Ussac / Brive Donzenac Objat Cosnac / 📞 05 55 92 29 68
+- Adresse officielle : 14 avenue de la Gare, 19270 Ussac (près de Brive 19100).
