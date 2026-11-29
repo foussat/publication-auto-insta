@@ -58,9 +58,9 @@ Réponds toujours en français, simplement. Il écrit souvent depuis son télép
 
 ## 9. Être trouvé facilement (Franck, 29/11 : « c'est à toi de me faire les propositions, j'ai besoin qu'on me trouve très facilement »)
 - Je n'attends pas qu'il le demande : chaque publication est optimisée pour la recherche locale.
-- 1re ligne de chaque texte : « motoculture » + une ville, en tournant : Brive (19100), Ussac (19270), Donzenac, Objat, Cosnac, Malemort, Allassac, Juillac, Tulle.
+- 1re ligne de chaque texte : « motoculture » + une ville, en tournant : Brive (19100), Ussac (19270), Donzenac, Objat, Cosnac, Malemort, Allassac, Juillac, Tulle, et aussi la Dordogne (24 : Terrasson, Sarlat) et le Lot (46 : Souillac, Martel). Mots de Franck (29/11) : « même le Lot, même le 24 la Dordogne et le Lot 46 ».
 - Lieu (géolocalisation) ajouté à chaque post (Ussac ou Brive).
-- Hashtags : #motoculture #motocultureBrive #Brive #Ussac #Donzenac #Objat #Cosnac #Correze.
+- Hashtags : #motoculture #motocultureBrive #Brive #Ussac #Donzenac #Objat #Cosnac #Correze #Dordogne #Terrasson #Lot #Souillac.
 - Profil Instagram proposé (à coller par Franck) : Nom « Alliance Motoculture Brive » ; bio :
   🔧 Motoculture · Atelier · Pièces / ISEKI · ECHO · TGB · Husqvarna · Stihl / 📍 14 av. de la Gare 19270 Ussac / Brive Donzenac Objat Cosnac / 📞 05 55 92 29 68
 - Adresse officielle : 14 avenue de la Gare, 19270 Ussac (près de Brive 19100).
