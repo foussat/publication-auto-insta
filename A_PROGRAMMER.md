@@ -193,3 +193,6 @@ Prix (TTC) — barré = prix normal Kerix (prixVente HT × 1,2) :
 | Cub Cadet XR5-3000 | 1 | 3 249 | 759 |
 Comparaison concurrents : en cours (agent), à appliquer : si un vendeur français est moins cher, on se place juste en dessous.
 ⚠️ Les XR5 sont aussi dans le devis SEB 2026PF-11031 (3 robots à 600 € HT).
+
+## Offres Husqvarna déjà relevées (ne publier que les NOUVELLES)
+- 09/12/2026 (husqvarna.com/fr/offres-en-cours) : Aspire R6V 849 € au lieu de 1 099 € + abri offert ; Aspire R4 avec kit 499 € au lieu de 699 € ; T435 449 € au lieu de 549 € jusqu'au 31/12 ; accessoires d'installation robot −30 à −50 %. Visuel : offres_husqvarna_2026-12-09.jpg (en attente OK Franck).
