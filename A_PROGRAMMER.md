@@ -196,3 +196,4 @@ Comparaison concurrents : en cours (agent), à appliquer : si un vendeur frança
 
 ## Offres Husqvarna déjà relevées (ne publier que les NOUVELLES)
 - 09/12/2026 (husqvarna.com/fr/offres-en-cours) : Aspire R6V 849 € au lieu de 1 099 € + abri offert ; Aspire R4 avec kit 499 € au lieu de 699 € ; T435 449 € au lieu de 549 € jusqu'au 31/12 ; accessoires d'installation robot −30 à −50 %. Visuel : offres_husqvarna_2026-12-09.jpg (en attente OK Franck).
+- Chaque lundi, relever AUSSI les offres ECHO (https://www.echotools.com/fr-FR/, gamme « coupe du bois et travaux sur arbres ») et les intégrer à la publication de la semaine (transmis le 09/12 par le Bureau Kerix, à confirmer par Franck).
