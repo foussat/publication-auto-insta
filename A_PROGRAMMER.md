@@ -199,3 +199,8 @@ Comparaison concurrents : en cours (agent), à appliquer : si un vendeur frança
 - Chaque lundi, relever AUSSI les offres ECHO (https://www.echotools.com/fr-FR/, gamme « coupe du bois et travaux sur arbres ») et les intégrer à la publication de la semaine (transmis le 09/12 par le Bureau Kerix, à confirmer par Franck).
 - 09/12/2026 ISEKI (isekifrance.wixsite.com/promo-iseki-france) : offres EGO 2026 valables jusqu'au 31/12/2026 (batterie 5 Ah offerte dès 899 € TTC ; 4 batteries 10 Ah offertes pour autoportée/zéro turn EGO ; pack 319 € offert pour robot Aura 2). Cashbacks ISEKI (tondeuses, élagueuse/sécateur) terminés (achats jusqu'au 30/04 et 15/05/2026). Visuel : offres_ego_2026-12-09.jpg.
 - 09/12/2026 ECHO (echotools.com/fr-FR) : aucune promotion affichée ; nouveauté souffleur à dos DPB-5900T.
+
+## Offres réseaux en message privé (10/12 soir) — à appliquer au comptoir
+- Echo PB-9010T : 999 € TTC (meilleur prix constaté ailleurs 1 069 €). Visuel : offre_echo_pb9010t.jpg
+- Husqvarna 590BTS : 1 099 € TTC au lieu de 1 199 €. Visuel : offre_husqvarna_590bts.jpg
+- Validité : jusqu'au 24/12/2026. Lien : https://www.alliancemotoculture19.com/machines-souffleurs.html + https://www.bourseauxaffaires.fr
