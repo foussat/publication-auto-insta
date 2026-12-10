@@ -149,7 +149,7 @@ Seulement 2 machines, jusqu'au 22 décembre.
 ## Pack BAHCO à saisir (Franck, 24/11/2026)
 Compté à l'inventaire du 23/11 (2016, 43,2 V, 1 de chaque) : tronçonneuse sur perche télescopique BCL135 + bineuse sarcleuse BCL141 + batterie dorsale lithium 1000 Wh BCL1B10.
 Prix : PACK 1 990 € TTC « à saisir » (prix normal 2 742,50 € TTC). Arguments de Franck : perche télescopique, matériel professionnel durable, batterie dorsale qui se branche aussi sur les autres accessoires Bahco.
-(Note : 1 990 € TTC = 1 658 € HT, sous le prix d'achat total 1 890 € HT : déstockage voulu par Franck.)
+(Déstockage voulu par Franck.)
 Photos : à prendre par Franck au magasin.
 
 | Date | Heure | Visuel | Sujet |
@@ -170,7 +170,7 @@ Une seule pièce de chaque.
 
 ## Offre Noël ROBOTS (Franck, 24/11/2026)
 Mots : « Robots offre Noël, tu gardes 4 points sur le stock actuel et tu les débarrasses tous sauf 520 et 580 ; regarde si tu trouves moins cher ailleurs, sinon tu y mets les moins chers de France ; on les aide à se faire plaisir pour Noël, on les accompagne ; toujours en bas carte et suivez-nous sur Bourse aux Affaires. »
-Réponses : Husqvarna = GARDER les prix promo à 2 % (prixMagasinTTC Kerix du 14/11) ; Cub Cadet XR5 = coût 600 € HT + 4 % = 759 € TTC.
+Réponses : Husqvarna = GARDER les prix promo à 2 % (prixMagasinTTC Kerix du 14/11) ; Cub Cadet XR5 = 759 € TTC.
 Exclus : AM520 (filaire et EPOS), 580.
 Prix (TTC) — barré = prix normal Kerix (prixVente HT × 1,2) :
 | Robot | Stock | Normal | Noël |
@@ -192,10 +192,38 @@ Prix (TTC) — barré = prix normal Kerix (prixVente HT × 1,2) :
 | Cub Cadet XR5-2000 | 2 | 2 499 | 759 |
 | Cub Cadet XR5-3000 | 1 | 3 249 | 759 |
 Comparaison concurrents : en cours (agent), à appliquer : si un vendeur français est moins cher, on se place juste en dessous.
-⚠️ Les XR5 sont aussi dans le devis SEB 2026PF-11031 (3 robots à 600 € HT).
+⚠️ Les XR5 sont aussi dans le devis SEB 2026PF-11031 (3 robots).
 
 ## Offres Husqvarna déjà relevées (ne publier que les NOUVELLES)
 - 09/12/2026 (husqvarna.com/fr/offres-en-cours) : Aspire R6V 849 € au lieu de 1 099 € + abri offert ; Aspire R4 avec kit 499 € au lieu de 699 € ; T435 449 € au lieu de 549 € jusqu'au 31/12 ; accessoires d'installation robot −30 à −50 %. Visuel : offres_husqvarna_2026-12-09.jpg (en attente OK Franck).
 - Chaque lundi, relever AUSSI les offres ECHO (https://www.echotools.com/fr-FR/, gamme « coupe du bois et travaux sur arbres ») et les intégrer à la publication de la semaine (transmis le 09/12 par le Bureau Kerix, à confirmer par Franck).
 - 09/12/2026 ISEKI (isekifrance.wixsite.com/promo-iseki-france) : offres EGO 2026 valables jusqu'au 31/12/2026 (batterie 5 Ah offerte dès 899 € TTC ; 4 batteries 10 Ah offertes pour autoportée/zéro turn EGO ; pack 319 € offert pour robot Aura 2). Cashbacks ISEKI (tondeuses, élagueuse/sécateur) terminés (achats jusqu'au 30/04 et 15/05/2026). Visuel : offres_ego_2026-12-09.jpg.
 - 09/12/2026 ECHO (echotools.com/fr-FR) : aucune promotion affichée ; nouveauté souffleur à dos DPB-5900T.
+
+## Nouveauté ISEKI SWE3+ (photo Franck, 10/12/2026) — EN ATTENTE OK + prix
+Tondeuse ISEKI série SWE3+ (carter acier, coupe 46 ou 53 cm, « 170 » sur le capot). Pas encore dans Kerix (aucun stock, aucun prix).
+Visuel : iseki_swe3plus_nouveaute.jpg (sans prix : « Prix et réservation au magasin d'Ussac »).
+
+| Date | Heure | Visuel | Sujet |
+|---|---|---|---|
+| Lun. 14 déc. 2026 (proposé) | 12h15 | iseki_swe3plus_nouveaute.jpg | Nouveauté ISEKI SWE3+, réservation pour le printemps |
+
+### Texte SWE3+
+Motoculture à Objat, Brive et Ussac : nouveauté ISEKI ! 🌱
+
+Tondeuse ISEKI série SWE3+
+👉 Carter acier, solide et durable
+👉 Coupe 46 cm ou 53 cm : 2 modèles au choix
+👉 Polyvalente et bien équipée pour l'entretien de tous les jours
+
+Préparez le printemps : réservez la vôtre dès maintenant.
+Conseil, mise en route et SAV dans notre atelier à Ussac.
+
+📍 Alliance Motoculture 19 – 14 avenue de la Gare, 19270 Ussac (près de Brive)
+📞 05 55 92 29 68
+🌐 https://alliancemotoculture19.com/
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+
+#motoculture #motocultureBrive #ISEKI #tondeuse #Brive #Ussac #Objat #Donzenac #Cosnac #Correze #Dordogne #Lot
+
+Google (sans téléphone ni hashtags) : même texte sans les lignes 📞 et #, bouton « Appeler ».
