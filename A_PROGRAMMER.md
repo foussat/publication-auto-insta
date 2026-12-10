@@ -202,5 +202,5 @@ Comparaison concurrents : en cours (agent), à appliquer : si un vendeur frança
 
 ## Offres réseaux en message privé (10/12 soir) — à appliquer au comptoir
 - Echo PB-9010T : 999 € TTC (meilleur prix constaté ailleurs 1 069 €). Visuel : offre_echo_pb9010t.jpg
-- Husqvarna 590BTS : 1 099 € TTC au lieu de 1 199 €. Visuel : offre_husqvarna_590bts.jpg
+- Husqvarna 590BTS : 999 € TTC au lieu de 1 199 € (concurrent LG Motoculture 1 019,15 € + 7,90 € port ; ordre Franck 10/12 20 h). Visuel : offre_husqvarna_590bts.jpg
 - Validité : jusqu'au 24/12/2026. Lien : https://www.alliancemotoculture19.com/machines-souffleurs.html + https://www.bourseauxaffaires.fr
