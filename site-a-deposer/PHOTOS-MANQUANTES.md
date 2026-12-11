@@ -24,7 +24,7 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Echo | Souffleur à dos Echo PB-9010T | echo-pb9010t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pb9010t.jpg) |
 | Husqvarna | Husqvarna 125B souffleur à main thermique | husq-125b | produit/husqvarna-125b-souffleur-a-main-thermique.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
 
-## Tronçonneuses / taille-haies (famille Bois) — 33 fiches (23 photos ajoutées, 0 doutes, 0 déjà OK, 10 à traiter)
+## Tronçonneuses / taille-haies (famille Bois) — 33 fiches (23 photos ajoutées, 10 doutes, 0 déjà OK, 0 à traiter)
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -35,8 +35,8 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Echo | Tronçonneuse Echo CS-3410 | echo-cs3410 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs3410.jpg) |
 | Echo | Tronçonneuse Echo CS-3510AC | echo-cs3510ac | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs3510ac.jpg) |
 | Echo | Tronçonneuse Echo CS-3510ES | echo-cs3510es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs3510es.jpg) |
-| Echo | Tronçonneuse Echo CS-352AC | echo-cs352ac | — | cassée (404) | ⏳ à traiter |
-| Echo | Tronçonneuse Echo CS-352ES | echo-cs352es | — | cassée (404) | ⏳ à traiter |
+| Echo | Tronçonneuse Echo CS-352AC | echo-cs352ac | — | cassée (404) | ⚠️ doute — pas de photo : CS-352AC absent du site Echo (fin de série) : photo officielle introuvable, risque de confusion avec un modèle voisin |
+| Echo | Tronçonneuse Echo CS-352ES | echo-cs352es | — | cassée (404) | ⚠️ doute — pas de photo : CS-352ES absent du site Echo (fin de série) : photo officielle introuvable, risque de confusion avec un modèle voisin |
 | Echo | Tronçonneuse Echo CS-4310SX | echo-cs4310sx | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs4310sx.jpg) |
 | Echo | Tronçonneuse Echo CS-501SX | echo-cs501sx | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs501sx.jpg) |
 | Echo | Tronçonneuse Echo CS-590 | echo-cs590 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs590.jpg) |
@@ -47,20 +47,20 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Echo | Tronçonneuse à batterie Echo DCS-3500 | echo-dcs3500 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs3500.jpg) |
 | Echo | Élagueuse Echo CS-2511TES | echo-cs2511tes | produit/elagueuse-echo-cs-2511tes.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs2511tes.jpg) |
 | Echo | Élagueuse Echo CS-2511TESC | echo-cs2511tesc | produit/elagueuse-echo-cs-2511tesc.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs2511tesc.jpg) |
-| Echo | Élagueuse Echo CS-280T | echo-cs280t | — | cassée (404) | ⏳ à traiter |
+| Echo | Élagueuse Echo CS-280T | echo-cs280t | — | cassée (404) | ⚠️ doute — pas de photo : CS-280T absent du site Echo (fin de série) : photo officielle introuvable, risque de confusion avec un modèle voisin |
 | Echo | Élagueuse Echo CS-280TES | echo-cs280tes | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs280tes.jpg) |
-| Echo | Élagueuse Echo CS-280TESC | echo-cs280tesc | — | cassée (404) | ⏳ à traiter |
+| Echo | Élagueuse Echo CS-280TESC | echo-cs280tesc | — | cassée (404) | ⚠️ doute — pas de photo : CS-280TESC absent du site Echo (fin de série) : photo officielle introuvable, risque de confusion avec un modèle voisin |
 | Echo | Élagueuse Echo CS-303T | echo-cs303t | produit/elagueuse-echo-cs-303t.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs303t.jpg) |
 | Echo | Élagueuse Echo CS-362TES | echo-cs362tes | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs362tes.jpg) |
 | Echo | Élagueuse à batterie Echo DCS-2500T | echo-dcs2500t | produit/elagueuse-a-batterie-echo-dcs-2500t.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs2500t.jpg) |
 | Echo | Élagueuse à batterie Echo DCS-3000T | echo-dcs3000t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs3000t.jpg) |
 | Echo | Élagueuse à batterie Echo DCS-3500T | echo-dcs3500t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs3500t.jpg) |
-| STIHL | HE 400 / 450 | th011 | — | absente | ⏳ à traiter |
-| STIHL | HE 500 / 550 | th012 | — | absente | ⏳ à traiter |
-| STIHL | HE 515 | th013 | — | absente | ⏳ à traiter |
-| STIHL | HE 600 / 700 | th014 | — | absente | ⏳ à traiter |
-| STIHL | HE 615 / 715 | th015 | — | absente | ⏳ à traiter |
-| STIHL | HEL 700 / 700 K | th016 | — | absente | ⏳ à traiter |
+| STIHL | HE 400 / 450 | th011 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
+| STIHL | HE 500 / 550 | th012 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
+| STIHL | HE 515 | th013 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
+| STIHL | HE 600 / 700 | th014 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
+| STIHL | HE 615 / 715 | th015 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
+| STIHL | HEL 700 / 700 K | th016 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
 
 ## Débroussailleuses / taille-haies / perches — 109 fiches (67 photos ajoutées, 0 doutes, 0 déjà OK, 42 à traiter)
 
