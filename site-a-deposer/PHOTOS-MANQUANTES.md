@@ -62,14 +62,14 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | STIHL | HE 615 / 715 | th015 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
 | STIHL | HEL 700 / 700 K | th016 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
 
-## Débroussailleuses / taille-haies / perches — 109 fiches (67 photos ajoutées, 0 doutes, 0 déjà OK, 42 à traiter)
+## Débroussailleuses / taille-haies / perches — 109 fiches (67 photos ajoutées, 42 doutes, 0 déjà OK, 0 à traiter)
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
-| ECHO | PPA-AH-HD 40 | am19-echo-ppa-ah-hd-40 | — | absente | ⏳ à traiter |
-| Echo | Accessoire pour appareil multi-fonctions Echo DPAS-HCA | echo-dpashca | — | cassée (404) | ⏳ à traiter |
-| Echo | Accessoire pour appareil multi-fonctions Echo DPAS-PP | echo-dpaspp | — | cassée (404) | ⏳ à traiter |
-| Echo | Accessoire pour appareil multi-fonctions Echo DPAS-TRIM | echo-dpastrim | — | cassée (404) | ⏳ à traiter |
+| ECHO | PPA-AH-HD 40 | am19-echo-ppa-ah-hd-40 | — | absente | ⚠️ doute — pas de photo : PPA-AH-HD 40 (fiche vue éclatée) : variante « 40 » introuvable chez Echo |
+| Echo | Accessoire pour appareil multi-fonctions Echo DPAS-HCA | echo-dpashca | — | cassée (404) | ⚠️ doute — pas de photo : DPAS-HCA absent du site Echo (fin de série ou référence non publiée) : photo officielle introuvable |
+| Echo | Accessoire pour appareil multi-fonctions Echo DPAS-PP | echo-dpaspp | — | cassée (404) | ⚠️ doute — pas de photo : DPAS-PP absent du site Echo (fin de série ou référence non publiée) : photo officielle introuvable |
+| Echo | Accessoire pour appareil multi-fonctions Echo DPAS-TRIM | echo-dpastrim | — | cassée (404) | ⚠️ doute — pas de photo : DPAS-TRIM absent du site Echo (fin de série ou référence non publiée) : photo officielle introuvable |
 | Echo | Accessoire pour appareil multi-fonctions Echo MTA-AH-HD | echo-mtaahhd | produit/accessoire-pour-appareil-multi-fonctions-echo-mta-ah-hd.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-mtaahhd.jpg) |
 | Echo | Accessoire pour appareil multi-fonctions Echo MTA-AHS-HD | echo-mtaahshd | produit/accessoire-pour-appareil-multi-fonctions-echo-mta-ahs-hd.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-mtaahshd.jpg) |
 | Echo | Accessoire pour appareil multi-fonctions Echo MTA-DAH | echo-mtadah | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-mtadah.jpg) |
@@ -81,8 +81,8 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Echo | Accessoire taille-haies pour élagueuse sur perche Echo PPA-AHHD | echo-ppaahhd | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-ppaahhd.jpg) |
 | Echo | Appareil multi-fonctions Echo PAS-2620ES | echo-pas2620es | produit/appareil-multi-fonctions-echo-pas-2620es.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pas2620es.jpg) |
 | Echo | Appareil multi-fonctions à batterie Echo DPAS-2600 | echo-dpas2600 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dpas2600.jpg) |
-| Echo | Appareil multi-fonctions à batterie Echo DPAS-300 | echo-dpas300 | — | cassée (404) | ⏳ à traiter |
-| Echo | Atomiseur Echo MB-5810 | echo-mb5810 | — | cassée (404) | ⏳ à traiter |
+| Echo | Appareil multi-fonctions à batterie Echo DPAS-300 | echo-dpas300 | — | cassée (404) | ⚠️ doute — pas de photo : DPAS-300 absent du site Echo (fin de série ou référence non publiée) : photo officielle introuvable |
+| Echo | Atomiseur Echo MB-5810 | echo-mb5810 | — | cassée (404) | ⚠️ doute — pas de photo : MB-5810 : le site Echo a deux versions (MB-5810/12 et MB-5810/20), version non précisée |
 | Echo | Coupe-bordures Echo GT-222ES | echo-gt222es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-gt222es.jpg) |
 | Echo | Coupe-bordures à batterie Echo DSRM-310 | echo-dsrm310 | produit/coupe-bordures-a-batterie-echo-dsrm-310.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dsrm310.jpg) |
 | Echo | Coupe-bordures à batterie Echo DTT-2100 | echo-dtt2100 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dtt2100.jpg) |
@@ -92,8 +92,8 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Echo | Débroussailleuse Echo SRM-237/U | echo-srm237u | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm237u.jpg) |
 | Echo | Débroussailleuse Echo SRM-237TES/L | echo-srm237tesl | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm237tesl.jpg) |
 | Echo | Débroussailleuse Echo SRM-237TES/U | echo-srm237tesu | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm237tesu.jpg) |
-| Echo | Débroussailleuse Echo SRM-2620TES/L | echo-srm2620tesl | — | cassée (404) | ⏳ à traiter |
-| Echo | Débroussailleuse Echo SRM-2620TES/U | echo-srm2620tesu | — | cassée (404) | ⏳ à traiter |
+| Echo | Débroussailleuse Echo SRM-2620TES/L | echo-srm2620tesl | — | cassée (404) | ⚠️ doute — pas de photo : SRM-2620TES/L absent du site Echo (fin de série ou référence non publiée) : photo officielle introuvable |
+| Echo | Débroussailleuse Echo SRM-2620TES/U | echo-srm2620tesu | — | cassée (404) | ⚠️ doute — pas de photo : SRM-2620TES/U absent du site Echo (fin de série ou référence non publiée) : photo officielle introuvable |
 | Echo | Débroussailleuse Echo SRM-2621TES/L | echo-srm2621tesl | produit/debroussailleuse-echo-srm-2621tes-l.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm2621tesl.jpg) |
 | Echo | Débroussailleuse Echo SRM-2621TES/U | echo-srm2621tesu | produit/debroussailleuse-echo-srm-2621tes-u.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm2621tesu.jpg) |
 | Echo | Débroussailleuse Echo SRM-267/U | echo-srm267u | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm267u.jpg) |
@@ -115,7 +115,7 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Echo | Débroussailleuse à dos Echo RM-3020T | echo-rm3020t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-rm3020t.jpg) |
 | Echo | Débroussailleuse à dos Echo RM-520ES | echo-rm520es | produit/debroussailleuse-a-dos-echo-rm-520es.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-rm520es.jpg) |
 | Echo | Découpeuse Echo CSG-7410ES | echo-csg7410es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-csg7410es.jpg) |
-| Echo | Rallonge pour appareil multi-fonctions Echo MTA-3XT | echo-mta3xt | — | cassée (404) | ⏳ à traiter |
+| Echo | Rallonge pour appareil multi-fonctions Echo MTA-3XT | echo-mta3xt | — | cassée (404) | ⚠️ doute — pas de photo : MTA-3XT : le site Echo n'a que MTA-3EXT (référence différente), non mis |
 | Echo | Taille-haies Echo HC-2020 | echo-hc2020 | produit/taille-haies-echo-hc-2020.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hc2020.jpg) |
 | Echo | Taille-haies Echo HC-2020R | echo-hc2020r | produit/taille-haies-echo-hc-2020r.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hc2020r.jpg) |
 | Echo | Taille-haies Echo HC-2320 | echo-hc2320 | produit/taille-haies-echo-hc-2320.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hc2320.jpg) |
@@ -142,39 +142,39 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Echo | Élagueuse sur perche Echo PPT-2620HES | echo-ppt2620hes | produit/elagueuse-sur-perche-echo-ppt-2620hes.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-ppt2620hes.jpg) |
 | Echo | Élagueuse sur perche à batterie Echo DPPF-310 | echo-dppf310 | produit/elagueuse-sur-perche-a-batterie-echo-dppf-310.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dppf310.jpg) |
 | Echo | Élagueuse sur perche à batterie Echo DPPT-2600LW | echo-dppt2600lw | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dppt2600lw.jpg) |
-| ISEKI | Débroussailleuse ISEKI IBCF33W | isekiro900008 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | Débroussailleuse ISEKI IBCF48W | isekiro900009 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | Débroussailleuse ISEKI IBCN26S | isekiro900004 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | Débroussailleuse ISEKI IBCN26W | isekiro900005 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | Débroussailleuse ISEKI IBCN33W | isekiro900006 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | Débroussailleuse ISEKI IBCN48W | isekiro900007 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | Débroussailleuse ISEKI IKBC48S | isekiro900010 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | Débroussailleuse ISEKI IMAT21S | isekiro900011 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | Débroussailleuse ISEKI IMAT26S | isekiro900012 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | Débroussailleuse ISEKI ITCR21S | isekiro900001 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | Débroussailleuse ISEKI ITRC21S | isekiro900002 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | Débroussailleuse ISEKI ITRC26S | isekiro900003 | — | cassée (401) | ⏳ à traiter |
-| Orec | SH50C | am19-orec-sh50c | — | absente | ⏳ à traiter |
-| Orec | SH72H | am19-orec-sh72h | — | absente | ⏳ à traiter |
-| Orec | SR600 | am19-orec-sr600 | — | absente | ⏳ à traiter |
-| Stihl | FS 130 | am19-stihl-fs-130 | — | absente | ⏳ à traiter |
-| Stihl | FS 130 R | am19-stihl-fs-130-r | — | absente | ⏳ à traiter |
-| Stihl | FS 150 | am19-stihl-fs-150 | — | absente | ⏳ à traiter |
-| Stihl | FS 151 | am19-stihl-fs-151 | — | absente | ⏳ à traiter |
-| Stihl | FS 180 | am19-stihl-fs-180 | — | absente | ⏳ à traiter |
-| Stihl | FS 200 (4109) | am19-stihl-fs-200-4109 | — | absente | ⏳ à traiter |
-| Stihl | FS 200 (4134) | am19-stihl-fs-200-4134 | — | absente | ⏳ à traiter |
-| Stihl | FS 200 R | am19-stihl-fs-200-r | — | absente | ⏳ à traiter |
-| Stihl | FS 202 | am19-stihl-fs-202 | — | absente | ⏳ à traiter |
-| Stihl | FS 220 K | am19-stihl-fs-220-k | — | absente | ⏳ à traiter |
-| Stihl | FS 240 RC-E | am19-stihl-fs-240-rc-e | — | absente | ⏳ à traiter |
-| Stihl | FS 250 R | am19-stihl-fs-250-r | — | absente | ⏳ à traiter |
-| Stihl | FS 260 | am19-stihl-fs-260 | — | absente | ⏳ à traiter |
-| Stihl | FS 260 C-E | am19-stihl-fs-260-c-e | — | absente | ⏳ à traiter |
-| Stihl | FS 260 RC-E | am19-stihl-fs-260-rc-e | — | absente | ⏳ à traiter |
-| Stihl | FS 280 | am19-stihl-fs-280 | — | absente | ⏳ à traiter |
-| Stihl | FS 280 K | am19-stihl-fs-280-k | — | absente | ⏳ à traiter |
-| Stihl | FS 310 | am19-stihl-fs-310 | — | absente | ⏳ à traiter |
+| ISEKI | Débroussailleuse ISEKI IBCF33W | isekiro900008 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI IBCF48W | isekiro900009 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI IBCN26S | isekiro900004 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI IBCN26W | isekiro900005 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI IBCN33W | isekiro900006 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI IBCN48W | isekiro900007 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI IKBC48S | isekiro900010 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI IMAT21S | isekiro900011 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI IMAT26S | isekiro900012 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI ITCR21S | isekiro900001 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI ITRC21S | isekiro900002 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI ITRC26S | isekiro900003 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| Orec | SH50C | am19-orec-sh50c | — | absente | ⚠️ doute — pas de photo : ancien modèle OREC (fiche vue éclatée) : photo officielle introuvable |
+| Orec | SH72H | am19-orec-sh72h | — | absente | ⚠️ doute — pas de photo : ancien modèle OREC (fiche vue éclatée) : photo officielle introuvable |
+| Orec | SR600 | am19-orec-sr600 | — | absente | ⚠️ doute — pas de photo : ancien modèle OREC (fiche vue éclatée) : photo officielle introuvable |
+| Stihl | FS 130 | am19-stihl-fs-130 | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 130 R | am19-stihl-fs-130-r | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 150 | am19-stihl-fs-150 | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 151 | am19-stihl-fs-151 | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 180 | am19-stihl-fs-180 | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 200 (4109) | am19-stihl-fs-200-4109 | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 200 (4134) | am19-stihl-fs-200-4134 | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 200 R | am19-stihl-fs-200-r | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 202 | am19-stihl-fs-202 | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 220 K | am19-stihl-fs-220-k | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 240 RC-E | am19-stihl-fs-240-rc-e | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 250 R | am19-stihl-fs-250-r | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 260 | am19-stihl-fs-260 | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 260 C-E | am19-stihl-fs-260-c-e | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 260 RC-E | am19-stihl-fs-260-rc-e | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 280 | am19-stihl-fs-280 | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 280 K | am19-stihl-fs-280-k | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
+| Stihl | FS 310 | am19-stihl-fs-310 | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
 
 ## Tondeuses — 4 fiches (4 photos ajoutées, 0 doutes, 0 déjà OK, 0 à traiter)
 
