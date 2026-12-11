@@ -3,7 +3,7 @@
 Relevé du 11/12/2026 (fiches produits + listes des familles, contrôle iPhone Playwright : image absente, logo « sans photo » ou image cassée naturalWidth = 0).
 Photos prises sur le site officiel du constructeur, hébergées dans `img-produits/` (préfixe `photo-`).
 
-## Souffleurs — 16 fiches (14 photos ajoutées, 1 doutes, 1 déjà OK, 0 à traiter)
+## Souffleurs — 18 fiches (16 photos ajoutées, 1 doutes, 1 déjà OK, 0 à traiter)
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -23,8 +23,10 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Echo | Souffleur à dos Echo PB-8010 | echo-pb8010 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pb8010.jpg) |
 | Echo | Souffleur à dos Echo PB-9010T | echo-pb9010t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pb9010t.jpg) |
 | Husqvarna | Husqvarna 125B souffleur à main thermique | husq-125b | produit/husqvarna-125b-souffleur-a-main-thermique.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+| Husqvarna | Husqvarna Souffleur 320iB | — | produit/husqvarna-souffleur-320ib.html | 1 vignette secondaire cassée (404) | ✅ vignette cassée retirée (photo principale déjà bonne) |
+| Husqvarna | Husqvarna Souffleur 530iB | — | produit/husqvarna-souffleur-530ib.html | 1 vignette secondaire cassée (404) | ✅ vignette cassée retirée (photo principale déjà bonne) |
 
-## Tronçonneuses / taille-haies (famille Bois) — 33 fiches (23 photos ajoutées, 10 doutes, 0 déjà OK, 0 à traiter)
+## Tronçonneuses / taille-haies (famille Bois) — 35 fiches (25 photos ajoutées, 10 doutes, 0 déjà OK, 0 à traiter)
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -55,6 +57,8 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Echo | Élagueuse à batterie Echo DCS-2500T | echo-dcs2500t | produit/elagueuse-a-batterie-echo-dcs-2500t.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs2500t.jpg) |
 | Echo | Élagueuse à batterie Echo DCS-3000T | echo-dcs3000t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs3000t.jpg) |
 | Echo | Élagueuse à batterie Echo DCS-3500T | echo-dcs3500t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs3500t.jpg) |
+| Husqvarna | Husqvarna 240i​ avec batterie et chargeur | — | produit/husqvarna-240i-avec-batterie-et-chargeur.html | 1 vignette secondaire cassée (404) | ✅ vignette cassée retirée (photo principale déjà bonne) |
+| Husqvarna | Husqvarna Tronçonneuse 240i | — | produit/husqvarna-tronconneuse-240i.html | 1 vignette secondaire cassée (404) | ✅ vignette cassée retirée (photo principale déjà bonne) |
 | STIHL | HE 400 / 450 | th011 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
 | STIHL | HE 500 / 550 | th012 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
 | STIHL | HE 515 | th013 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
@@ -176,7 +180,7 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Stihl | FS 280 K | am19-stihl-fs-280-k | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
 | Stihl | FS 310 | am19-stihl-fs-310 | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
 
-## Tondeuses — 4 fiches (4 photos ajoutées, 0 doutes, 0 déjà OK, 0 à traiter)
+## Tondeuses — 8 fiches (8 photos ajoutées, 0 doutes, 0 déjà OK, 0 à traiter)
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -184,6 +188,10 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Echo | Tondeuse à batterie Echo DLM-310/46P | echo-dlm31046p | produit/tondeuse-a-batterie-echo-dlm-310-46p.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dlm31046p.jpg) |
 | Echo | Tondeuse à batterie Echo DLM-310/46SP | echo-dlm31046sp | produit/tondeuse-a-batterie-echo-dlm-310-46sp.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dlm31046sp.jpg) |
 | Echo | Tondeuse à batterie Echo DLM-5100SP | echo-dlm5100sp | produit/tondeuse-a-batterie-echo-dlm-5100sp.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dlm5100sp.jpg) |
+| Gardena | Gardena Tondeuse HandyMower 22/18V P4A - sans chargeur ni batterie | — | produit/gardena-tondeuse-handymower-22-18v-p4a-sans-chargeur-ni-batterie.html | 1 vignette secondaire cassée (404) | ✅ vignette cassée retirée (photo principale déjà bonne) |
+| Gardena | Gardena Tondeuse sur batterie HandyMower 22/18V P4A - Kit prêt à l&#x27;emploi | — | produit/gardena-tondeuse-sur-batterie-handymower-22-18v-p4a-kit-pret-a-l-emploi.html | 1 vignette secondaire cassée (404) | ✅ vignette cassée retirée (photo principale déjà bonne) |
+| Husqvarna | Husqvarna LB 144i avec batterie et chargeur | — | produit/husqvarna-lb-144i-avec-batterie-et-chargeur.html | 1 vignette secondaire cassée (404) | ✅ vignette cassée retirée (photo principale déjà bonne) |
+| Husqvarna | Husqvarna Tondeuse LB 144i | — | produit/husqvarna-tondeuse-lb-144i.html | 1 vignette secondaire cassée (404) | ✅ vignette cassée retirée (photo principale déjà bonne) |
 
 ## Autoportées (accessoires Cub Cadet) — 4 fiches (0 photos ajoutées, 4 doutes, 0 déjà OK, 0 à traiter)
 
@@ -213,60 +221,61 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Rink | Rink DS800 Jacobsen Truckster | rink-ds800jacobsentruckster | — | absente | ⚠️ doute — pas de photo : photo officielle Rink DS800 montée sur John Deere, pas sur Jacobsen Truckster : non mise |
 | Rink | Rink DS800 Toro Workman | rink-ds800toroworkman | — | absente | ⚠️ doute — pas de photo : photo officielle Rink DS800 montée sur John Deere, pas sur Toro Workman : non mise |
 
-## Quads et SSV — 50 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 50 à traiter)
+## Quads et SSV — 51 fiches (0 photos ajoutées, 51 doutes, 0 déjà OK, 0 à traiter)
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
-| Gruau | Remorquad remorque multifonction bennage hydraulique | dm-gruau-121 | — | absente | ⏳ à traiter |
-| Gruau | Tondo débroussailleuse portée 3 points 1200 à 1500 mm | dm-gruau-122 | — | absente | ⏳ à traiter |
-| Gruau | Tondoquad 1200 tondeuse débroussailleuse à fléaux pour quad | dm-gruau-120 | — | absente | ⏳ à traiter |
-| Hytrack | HY 110 ST 107cc blanc | dm-hytrack-hy-110-st-107cc-blanc | — | absente | ⏳ à traiter |
-| Hytrack | HY 110 ST 107cc noir | dm-hytrack-hy-110-st-107cc-noir | — | absente | ⏳ à traiter |
-| Hytrack | HY 110X bleu | dm-hytrack-hy-110x-bleu | — | absente | ⏳ à traiter |
-| Hytrack | HY 110X rouge | dm-hytrack-hy-110x-rouge | — | absente | ⏳ à traiter |
-| Hytrack | HY 200ST 177cc 4x2 blanc T3b | dm-hytrack-hy-200st-177cc-4x2-blanc-t3b | — | absente | ⏳ à traiter |
-| Hytrack | HY 35EV quad électrique enfant rouge | dm-hytrack-hy-35ev-quad-lectrique-enfant-rouge | — | absente | ⏳ à traiter |
-| Hytrack | HY 500X 4x4 noir 493cc | dm-hytrack-hy-500x-4x4-noir-493cc | — | absente | ⏳ à traiter |
-| Hytrack | HY 550X EPS 4x4 noir 493cc | dm-hytrack-hy-550x-eps-4x4-noir-493cc | — | absente | ⏳ à traiter |
-| Hytrack | HY 650X EPS 4x4 gris 580cc | dm-hytrack-hy-650x-eps-4x4-gris-580cc | — | absente | ⏳ à traiter |
-| Hytrack | Jobber EV10 électrique 4x4 sable | dm-hytrack-jobber-ev10-lectrique-4x4-sable | — | absente | ⏳ à traiter |
-| Hytrack | Jobber EV5 électrique 4x2 5kW blanc Euro 4 | dm-hytrack-jobber-ev5-lectrique-4x2-5kw-blanc-euro-4 | — | absente | ⏳ à traiter |
-| Hytrack | Jobber EV5 électrique 4x2 Full option vert Euro 4 | dm-hytrack-jobber-ev5-lectrique-4x2-full-option-vert-euro-4 | — | absente | ⏳ à traiter |
-| Hytrack | MP4 quad électrique 4x2 blanc | dm-hytrack-mp4-quad-lectrique-4x2-blanc | — | absente | ⏳ à traiter |
-| Hytrack | MP4-8 EPS quad électrique 4x4 noir | dm-hytrack-mp4-8-eps-quad-lectrique-4x4-noir | — | absente | ⏳ à traiter |
-| Masai | A 500IX 471cc 4x4 noir T3 | dm-masai-a-500ix-471cc-4x4-noir-t3 | — | absente | ⏳ à traiter |
-| Masai | A 500IX EPS 471cc 4x4 rouge T3 | dm-masai-a-500ix-eps-471cc-4x4-rouge-t3 | — | absente | ⏳ à traiter |
-| Masai | A 550IX 546cc 4x4 noir Euro 4 | dm-masai-a-550ix-546cc-4x4-noir-euro-4 | — | absente | ⏳ à traiter |
-| Masai | A 550IX EPS 546cc 4x4 blanc Euro 4 | dm-masai-a-550ix-eps-546cc-4x4-blanc-euro-4 | — | absente | ⏳ à traiter |
-| Masai | A 750IX EPS 686cc 4x4 rouge | dm-masai-a-750ix-eps-686cc-4x4-rouge | — | absente | ⏳ à traiter |
-| Masai | Moto Furious 50cc rouge | dm-masai-moto-furious-50cc-rouge | — | absente | ⏳ à traiter |
-| Masai | Moto Furious Racing 125cc ABS blanc et rouge | dm-masai-moto-furious-racing-125cc-abs-blanc-et-rouge | — | absente | ⏳ à traiter |
-| Masai | Moto Razer 50cc blanche | dm-masai-moto-razer-50cc-blanche | — | absente | ⏳ à traiter |
-| Masai | Moto Rider 50cc noire | dm-masai-moto-rider-50cc-noire | — | absente | ⏳ à traiter |
-| Masai | Moto Vision 50cc électrique 3000W blanche | dm-masai-moto-vision-50cc-lectrique-3000w-blanche | — | absente | ⏳ à traiter |
-| Masai | Moto Vision électrique 5kW noire | dm-masai-moto-vision-lectrique-5kw-noire | — | absente | ⏳ à traiter |
-| Masai | Moto X-Ray 125cc noire | dm-masai-moto-x-ray-125cc-noire | — | absente | ⏳ à traiter |
-| Masai | Moto X-Ray 50cc noire | dm-masai-moto-x-ray-50cc-noire | — | absente | ⏳ à traiter |
-| Masai | S50 50cc noir (non homologué route) | dm-masai-s50-50cc-noir-non-homologu-route | — | absente | ⏳ à traiter |
-| Masai | S50 50cc rouge (non homologué route) | dm-masai-s50-50cc-rouge-non-homologu-route | — | absente | ⏳ à traiter |
-| Masai | X 300 SSV 250cc 4x2 noir (stock limité) | dm-masai-x-300-ssv-250cc-4x2-noir-stock-limit | — | absente | ⏳ à traiter |
-| Surron | Light Bee X Off Road violet 3000W 40Ah | dm-surron-light-bee-x-off-road-violet-3000w-40ah | — | absente | ⏳ à traiter |
-| TGB | Blade 550 FLX EPS 503cc noir | dm-tgb-blade-550-flx-eps-503cc-noir | — | absente | ⏳ à traiter |
-| TGB | Blade 600 LTX ABS 561cc noir mat | dm-tgb-blade-600-ltx-abs-561cc-noir-mat | — | absente | ⏳ à traiter |
-| TGB | Blade 600 LTX EPS 561cc gris | dm-tgb-blade-600-ltx-eps-561cc-gris | — | absente | ⏳ à traiter |
-| TGB | Blade 600 SEX EPS 561cc gris | dm-tgb-blade-600-sex-eps-561cc-gris | — | absente | ⏳ à traiter |
-| TGB | Blade 600 SEX EPS 561cc noir Candy | dm-tgb-blade-600-sex-eps-561cc-noir-candy | — | absente | ⏳ à traiter |
-| TGB | Scooter Bullet 50cc noir | dm-tgb-scooter-bullet-50cc-noir | — | absente | ⏳ à traiter |
-| Talaria | Komodo L3e blanc | dm-talaria-komodo-l3e-blanc | — | absente | ⏳ à traiter |
-| Talaria | Komodo L3e noir | dm-talaria-komodo-l3e-noir | — | absente | ⏳ à traiter |
-| Talaria | Sting 3000 Off Road noire | dm-talaria-sting-3000-off-road-noire | — | absente | ⏳ à traiter |
-| Talaria | Sting 4000 ABS noire | dm-talaria-sting-4000-abs-noire | — | absente | ⏳ à traiter |
-| Talaria | Sting Pro Offroad noire | dm-talaria-sting-pro-offroad-noire | — | absente | ⏳ à traiter |
-| Talaria | Sting Pro noire | dm-talaria-sting-pro-noire | — | absente | ⏳ à traiter |
-| Talaria | Sting TL4000 V2 noire édition limitée | dm-talaria-sting-tl4000-v2-noire-dition-limite | — | absente | ⏳ à traiter |
-| Talaria | XXX TL2500 homologuée 40A | dm-talaria-xxx-tl2500-homologue-40a | — | absente | ⏳ à traiter |
-| Talaria | xXx Mini noire batterie 25Ah | dm-talaria-xxx-mini-noire-batterie-25ah | — | absente | ⏳ à traiter |
-| Vilkan | Accessoire remorque : Benne capacite 1000 kg | dm-vilkan-accessoire-remorque-benne-capacite-1000-kg | — | absente | ⏳ à traiter |
+| Gruau | Remorquad remorque multifonction bennage hydraulique | dm-gruau-121 | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Gruau | Tondo débroussailleuse portée 3 points 1200 à 1500 mm | dm-gruau-122 | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Gruau | Tondoquad 1200 tondeuse débroussailleuse à fléaux pour quad | dm-gruau-120 | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | HY 110 ST 107cc blanc | dm-hytrack-hy-110-st-107cc-blanc | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | HY 110 ST 107cc noir | dm-hytrack-hy-110-st-107cc-noir | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | HY 110X bleu | dm-hytrack-hy-110x-bleu | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | HY 110X rouge | dm-hytrack-hy-110x-rouge | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | HY 200ST 177cc 4x2 blanc T3b | dm-hytrack-hy-200st-177cc-4x2-blanc-t3b | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | HY 35EV quad électrique enfant rouge | dm-hytrack-hy-35ev-quad-lectrique-enfant-rouge | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | HY 500X 4x4 noir 493cc | dm-hytrack-hy-500x-4x4-noir-493cc | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | HY 550X EPS 4x4 noir 493cc | dm-hytrack-hy-550x-eps-4x4-noir-493cc | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | HY 650X EPS 4x4 gris 580cc | dm-hytrack-hy-650x-eps-4x4-gris-580cc | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | Jobber EV10 électrique 4x4 sable | dm-hytrack-jobber-ev10-lectrique-4x4-sable | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | Jobber EV5 électrique 4x2 5kW blanc Euro 4 | dm-hytrack-jobber-ev5-lectrique-4x2-5kw-blanc-euro-4 | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | Jobber EV5 électrique 4x2 Full option vert Euro 4 | dm-hytrack-jobber-ev5-lectrique-4x2-full-option-vert-euro-4 | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | MP4 quad électrique 4x2 blanc | dm-hytrack-mp4-quad-lectrique-4x2-blanc | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Hytrack | MP4-8 EPS quad électrique 4x4 noir | dm-hytrack-mp4-8-eps-quad-lectrique-4x4-noir | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | A 500IX 471cc 4x4 noir T3 | dm-masai-a-500ix-471cc-4x4-noir-t3 | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | A 500IX EPS 471cc 4x4 rouge T3 | dm-masai-a-500ix-eps-471cc-4x4-rouge-t3 | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | A 550IX 546cc 4x4 noir Euro 4 | dm-masai-a-550ix-546cc-4x4-noir-euro-4 | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | A 550IX EPS 546cc 4x4 blanc Euro 4 | dm-masai-a-550ix-eps-546cc-4x4-blanc-euro-4 | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | A 750IX EPS 686cc 4x4 rouge | dm-masai-a-750ix-eps-686cc-4x4-rouge | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | Moto Furious 50cc rouge | dm-masai-moto-furious-50cc-rouge | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | Moto Furious Racing 125cc ABS blanc et rouge | dm-masai-moto-furious-racing-125cc-abs-blanc-et-rouge | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | Moto Razer 50cc blanche | dm-masai-moto-razer-50cc-blanche | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | Moto Rider 50cc noire | dm-masai-moto-rider-50cc-noire | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | Moto Vision 50cc électrique 3000W blanche | dm-masai-moto-vision-50cc-lectrique-3000w-blanche | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | Moto Vision électrique 5kW noire | dm-masai-moto-vision-lectrique-5kw-noire | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | Moto X-Ray 125cc noire | dm-masai-moto-x-ray-125cc-noire | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | Moto X-Ray 50cc noire | dm-masai-moto-x-ray-50cc-noire | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | S50 50cc noir (non homologué route) | dm-masai-s50-50cc-noir-non-homologu-route | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | S50 50cc rouge (non homologué route) | dm-masai-s50-50cc-rouge-non-homologu-route | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Masai | X 300 SSV 250cc 4x2 noir (stock limité) | dm-masai-x-300-ssv-250cc-4x2-noir-stock-limit | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Surron | Light Bee X Off Road violet 3000W 40Ah | dm-surron-light-bee-x-off-road-violet-3000w-40ah | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| TGB | Blade 400 425 4X4 (avant 2015) | (éclaté, am19-recherche.js) | — | absente (logo) | ⚠️ doute — pas de photo : ancien modèle TGB d'avant 2015, photo officielle introuvable |
+| TGB | Blade 550 FLX EPS 503cc noir | dm-tgb-blade-550-flx-eps-503cc-noir | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| TGB | Blade 600 LTX ABS 561cc noir mat | dm-tgb-blade-600-ltx-abs-561cc-noir-mat | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| TGB | Blade 600 LTX EPS 561cc gris | dm-tgb-blade-600-ltx-eps-561cc-gris | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| TGB | Blade 600 SEX EPS 561cc gris | dm-tgb-blade-600-sex-eps-561cc-gris | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| TGB | Blade 600 SEX EPS 561cc noir Candy | dm-tgb-blade-600-sex-eps-561cc-noir-candy | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| TGB | Scooter Bullet 50cc noir | dm-tgb-scooter-bullet-50cc-noir | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Talaria | Komodo L3e blanc | dm-talaria-komodo-l3e-blanc | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Talaria | Komodo L3e noir | dm-talaria-komodo-l3e-noir | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Talaria | Sting 3000 Off Road noire | dm-talaria-sting-3000-off-road-noire | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Talaria | Sting 4000 ABS noire | dm-talaria-sting-4000-abs-noire | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Talaria | Sting Pro Offroad noire | dm-talaria-sting-pro-offroad-noire | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Talaria | Sting Pro noire | dm-talaria-sting-pro-noire | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Talaria | Sting TL4000 V2 noire édition limitée | dm-talaria-sting-tl4000-v2-noire-dition-limite | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Talaria | XXX TL2500 homologuée 40A | dm-talaria-xxx-tl2500-homologue-40a | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Talaria | xXx Mini noire batterie 25Ah | dm-talaria-xxx-mini-noire-batterie-25ah | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
+| Vilkan | Accessoire remorque : Benne capacite 1000 kg | dm-vilkan-accessoire-remorque-benne-capacite-1000-kg | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
 
 ## Brouettes / transporteurs — 5 fiches (2 photos ajoutées, 3 doutes, 0 déjà OK, 0 à traiter)
 
