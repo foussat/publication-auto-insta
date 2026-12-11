@@ -86,7 +86,7 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Echo | Appareil multi-fonctions Echo PAS-2620ES | echo-pas2620es | produit/appareil-multi-fonctions-echo-pas-2620es.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pas2620es.jpg) |
 | Echo | Appareil multi-fonctions à batterie Echo DPAS-2600 | echo-dpas2600 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dpas2600.jpg) |
 | Echo | Appareil multi-fonctions à batterie Echo DPAS-300 | echo-dpas300 | — | cassée (404) | ⚠️ doute — pas de photo : DPAS-300 absent du site Echo (fin de série ou référence non publiée) : photo officielle introuvable |
-| Echo | Atomiseur Echo MB-5810 | echo-mb5810 | — | cassée (404) | ⚠️ doute — pas de photo : MB-5810 : le site Echo a deux versions (MB-5810/12 et MB-5810/20), version non précisée |
+| Echo | Atomiseur Echo MB-5810 | echo-mb5810 | — | cassée (404) | ✅ passe 2 : photo ajoutée (img-produits/photo-echo-mb5810.jpg + 2 vues, page officielle echotools MB-5810/12, même version que l'éclaté de la fiche) |
 | Echo | Coupe-bordures Echo GT-222ES | echo-gt222es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-gt222es.jpg) |
 | Echo | Coupe-bordures à batterie Echo DSRM-310 | echo-dsrm310 | produit/coupe-bordures-a-batterie-echo-dsrm-310.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dsrm310.jpg) |
 | Echo | Coupe-bordures à batterie Echo DTT-2100 | echo-dtt2100 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dtt2100.jpg) |
@@ -150,14 +150,14 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | ISEKI | Débroussailleuse ISEKI IBCF48W | isekiro900009 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
 | ISEKI | Débroussailleuse ISEKI IBCN26S | isekiro900004 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
 | ISEKI | Débroussailleuse ISEKI IBCN26W | isekiro900005 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
-| ISEKI | Débroussailleuse ISEKI IBCN33W | isekiro900006 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI IBCN33W | isekiro900006 | — | cassée (401) | ✅ passe 2 : photo ajoutée (img-produits/photo-isekiro900006.jpg, fichier officiel iseki.fr « IBCN33W.jpg ») |
 | ISEKI | Débroussailleuse ISEKI IBCN48W | isekiro900007 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
-| ISEKI | Débroussailleuse ISEKI IKBC48S | isekiro900010 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI IKBC48S | isekiro900010 | — | cassée (401) | ✅ passe 2 : photo ajoutée (img-produits/photo-isekiro900010.jpg, fichier officiel iseki.fr « IKBC48S.jpg ») |
 | ISEKI | Débroussailleuse ISEKI IMAT21S | isekiro900011 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
 | ISEKI | Débroussailleuse ISEKI IMAT26S | isekiro900012 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
 | ISEKI | Débroussailleuse ISEKI ITCR21S | isekiro900001 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
 | ISEKI | Débroussailleuse ISEKI ITRC21S | isekiro900002 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
-| ISEKI | Débroussailleuse ISEKI ITRC26S | isekiro900003 | — | cassée (401) | ⚠️ doute — pas de photo : débroussailleuse ISEKI absente d'iseki.fr (photo seulement sur l'extranet myiseki, bloqué au public) : photo officielle introuvable |
+| ISEKI | Débroussailleuse ISEKI ITRC26S | isekiro900003 | — | cassée (401) | ✅ passe 2 : photo ajoutée (img-produits/photo-isekiro900003.jpg, fichier officiel iseki.fr « ITRC26S.jpg ») |
 | Orec | SH50C | am19-orec-sh50c | — | absente | ⚠️ doute — pas de photo : ancien modèle OREC (fiche vue éclatée) : photo officielle introuvable |
 | Orec | SH72H | am19-orec-sh72h | — | absente | ⚠️ doute — pas de photo : ancien modèle OREC (fiche vue éclatée) : photo officielle introuvable |
 | Orec | SR600 | am19-orec-sr600 | — | absente | ⚠️ doute — pas de photo : ancien modèle OREC (fiche vue éclatée) : photo officielle introuvable |
@@ -347,7 +347,32 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 
 ## Fichiers à déposer (FileZilla, même arborescence que le site)
 
-- Racine : `am19-sync.js`, `cat-brouettes.js`, `cat-debroussailleuses.js`, `cat-robots.js`, `cat-souffleurs.js`, `cat-tondeuses.js`, `cat-tronconneuses.js` (am19-sync.js : seulement 2 photos ISEKI ajoutées dans la table AM19_ISEKI_PHOTOS)
-- `img-produits/` : 111 photos `photo-*.jpg` (nouvelles)
-- `produit/` : 90 fiches (seule l'image change : balise img, vignettes, og:image, JSON-LD image)
+- Racine : `cat-brouettes.js`, `cat-debroussailleuses.js`, `cat-robots.js`, `cat-souffleurs.js`, `cat-tondeuses.js`, `cat-tronconneuses.js` (`am19-sync.js` est identique à la version en ligne : inutile de le déposer)
+- `img-produits/` : toutes les photos `photo-*.jpg` (photos principales + vignettes `photo-<id>-2/3/4.jpg`)
+- `produit/` : 90 fiches. Forme identique à la version en ligne : même nombre de vignettes, seules les URL d'images changent (pas d'og:image ajouté)
+- Contrôle avant dépôt : `python3 outils/controle_forme.py site-a-deposer` → « OK : forme identique partout »
 - Captures iPhone : `captures-photos/` (non à déposer)
+
+
+## Passe 2 — 11/12/2026 (hors quads)
+
+Règle : photo du modèle EXACT (même référence, même version), prise sur le site officiel, copiée dans `img-produits/`. Forme de fiche identique à celle en ligne (contrôle `outils/controle_forme.py` : OK).
+
+**Correction de forme (demande de Franck)** : la 1re passe avait réduit chaque galerie à 1 photo. Toutes les galeries sont remises avec le même nombre d'images qu'en ligne (111 produits Echo / Husqvarna / ISEKI, 90 fiches) ; vignettes copiées en local depuis les pages officielles echotools.com (vues du modèle exact uniquement) ; vignette introuvable → photo principale à sa place. Captures : `captures-photos/fiche-avant.png` (en ligne) et `fiche-apres.png`.
+
+| Famille | Fiche | Résultat passe 2 |
+|---|---|---|
+| Débroussailleuses | Echo MB-5810 | ✅ photo + 2 vues (echotools MB-5810/12 ; l'éclaté de la fiche est celui de la MB-5810/12) |
+| Débroussailleuses | ISEKI IBCN33W, ITRC26S, IKBC48S | ✅ photos officielles iseki.fr au nom exact du modèle |
+| Débroussailleuses | ISEKI IBCF33W, IBCF48W, IBCN26S, IBCN26W, IBCN48W, IMAT21S, IMAT26S, ITCR21S, ITRC21S | ⚠️ reste en doute : iseki.fr n'a que des modèles voisins (IBCN33W, IBCN21S, ITRC26S, IMAT générique) |
+| Souffleurs / Bois / Débroussailleuses | Echo PB-760LN, CS-352AC, CS-352ES, CS-280T, CS-280TESC, DPAS-300, DPAS-HCA, DPAS-PP, DPAS-TRIM, SRM-2620TES/L, SRM-2620TES/U, PPA-AH-HD 40 | ⚠️ reste en doute : absents de tous les sites echotools (9 pays) ; seuls des modèles voisins existent (CS-3510, CS-280TES, DPAS-2600, SRM-2621TES…) |
+| Débroussailleuses | Echo MTA-3XT | ⚠️ reste en doute : Echo n'a que MTA-3EXT (autre référence) |
+| Bois / Débroussailleuses | STIHL HE 400/450 à HEL 700, FS 130 à FS 310 (24 fiches) | ⚠️ reste en doute : absents de stihl.fr (seuls FS 131, FS 240 C-E / R, FS 261… : autres versions). En plus, ces fiches ont 0 photo en ligne : en ajouter une change le nombre d'images, refusé par le contrôle de forme |
+| Débroussailleuses | Orec SH50C, SH72H, SR600 | ⚠️ reste en doute : pas sur le site Orec / iseki.fr (seuls SH61, SH71H…) ; 0 photo en ligne (même blocage du contrôle) |
+| Autoportées | Cub Cadet (4 accessoires) | ⚠️ reste en doute : 0 photo en ligne (cat-autoportes.js) → ajout bloqué par le contrôle de forme |
+| Machines diverses | Rink DS800 Jacobsen / Toro | ⚠️ reste en doute : 0 photo en ligne + photo officielle seulement sur John Deere |
+| Micro-tracteurs | Redexim Power Box Rake 1500 | ⚠️ reste en doute : page officielle supprimée (404), photos 404 |
+| Brouettes | ISEKI XG25, XG500D, XG550DI-H | ⚠️ reste en doute : absents d'iseki.fr (seul XG550DI-HA) |
+| Remorques | Sorel Bois éco 8501BM / 95002SBM / 9500BM, Rustique R200 | ⚠️ reste en doute (inchangé) |
+
+Vu en passant (non corrigé) : dans `am19-sync.js`, la table AM19_ISEKI_PHOTOS associe des photos de modèles voisins (XG35 pour XG25, XG550DI pour XG500D, IBCN33W pour IBCF33W…), mais la fonction `corrigerPhotos` n'est appelée nulle part : sans effet aujourd'hui. La fiche ISEKI IBCN33W affiche « 0 € TTC ».
