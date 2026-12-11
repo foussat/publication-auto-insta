@@ -200,18 +200,18 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 |---|---|---|---|---|---|
 | Husqvarna | CEORA® 546 EPOS® | hg970467901 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-hg970467901.jpg) |
 
-## Micro-tracteurs — 1 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 1 à traiter)
+## Micro-tracteurs — 1 fiches (0 photos ajoutées, 1 doutes, 0 déjà OK, 0 à traiter)
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
-| Redexim | Redexim Power Box Rake 1500 | redexim-powerboxrake1500 | — | cassée (404) | ⏳ à traiter |
+| Redexim | Redexim Power Box Rake 1500 | redexim-powerboxrake1500 | — | cassée (404) | ⚠️ doute — pas de photo : Power Box Rake 1500 retiré du site Redexim (seul le 800 reste) : photo exacte introuvable |
 
-## Machines diverses (pulvérisateurs / sableuses) — 2 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 2 à traiter)
+## Machines diverses (pulvérisateurs / sableuses) — 2 fiches (0 photos ajoutées, 2 doutes, 0 déjà OK, 0 à traiter)
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
-| Rink | Rink DS800 Jacobsen Truckster | rink-ds800jacobsentruckster | — | absente | ⏳ à traiter |
-| Rink | Rink DS800 Toro Workman | rink-ds800toroworkman | — | absente | ⏳ à traiter |
+| Rink | Rink DS800 Jacobsen Truckster | rink-ds800jacobsentruckster | — | absente | ⚠️ doute — pas de photo : photo officielle Rink DS800 montée sur John Deere, pas sur Jacobsen Truckster : non mise |
+| Rink | Rink DS800 Toro Workman | rink-ds800toroworkman | — | absente | ⚠️ doute — pas de photo : photo officielle Rink DS800 montée sur John Deere, pas sur Toro Workman : non mise |
 
 ## Quads et SSV — 50 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 50 à traiter)
 
@@ -268,15 +268,15 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Talaria | xXx Mini noire batterie 25Ah | dm-talaria-xxx-mini-noire-batterie-25ah | — | absente | ⏳ à traiter |
 | Vilkan | Accessoire remorque : Benne capacite 1000 kg | dm-vilkan-accessoire-remorque-benne-capacite-1000-kg | — | absente | ⏳ à traiter |
 
-## Brouettes / transporteurs — 5 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 5 à traiter)
+## Brouettes / transporteurs — 5 fiches (2 photos ajoutées, 3 doutes, 0 déjà OK, 0 à traiter)
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
-| ISEKI | XG25 | isekimt900029 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | XG35 | isekimt900030 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | XG500D | isekimt900031 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | XG550DI | isekimt900032 | — | cassée (401) | ⏳ à traiter |
-| ISEKI | XG550DI-H | isekimt900033 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | XG25 | isekimt900029 | — | cassée (401) | ⚠️ doute — pas de photo : XG25 absent d'iseki.fr (photo seulement sur l'extranet myiseki bloqué) : photo officielle introuvable |
+| ISEKI | XG35 | isekimt900030 | — | cassée (401) | ✅ photo ajoutée (img-produits/photo-isekimt900030.jpg) |
+| ISEKI | XG500D | isekimt900031 | — | cassée (401) | ⚠️ doute — pas de photo : XG500D absent d'iseki.fr : photo officielle introuvable |
+| ISEKI | XG550DI | isekimt900032 | — | cassée (401) | ✅ photo ajoutée (img-produits/photo-isekimt900032.jpg) |
+| ISEKI | XG550DI-H | isekimt900033 | — | cassée (401) | ⚠️ doute — pas de photo : photo officielle iseki.fr marquée XG550DI-HA (le produit est XG550DI-H) : non mise |
 
 ## Équipements de protection / batteries — 11 fiches (0 photos ajoutées, 0 doutes, 11 déjà OK, 0 à traiter)
 
