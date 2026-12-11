@@ -3,7 +3,7 @@
 Relevé du 11/12/2026 (fiches produits + listes des familles, contrôle iPhone Playwright : image absente, logo « sans photo » ou image cassée naturalWidth = 0).
 Photos prises sur le site officiel du constructeur, hébergées dans `img-produits/` (préfixe `photo-`).
 
-## Souffleurs — 18 fiches (16 photos ajoutées, 1 doutes, 1 déjà OK, 0 à traiter)
+## Souffleurs — 18 lignes : 14 photos ajoutées, 1 doutes (sans photo), 1 déjà OK, 2 vignettes cassées retirées
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Husqvarna | Husqvarna Souffleur 320iB | — | produit/husqvarna-souffleur-320ib.html | 1 vignette secondaire cassée (404) | ✅ vignette cassée retirée (photo principale déjà bonne) |
 | Husqvarna | Husqvarna Souffleur 530iB | — | produit/husqvarna-souffleur-530ib.html | 1 vignette secondaire cassée (404) | ✅ vignette cassée retirée (photo principale déjà bonne) |
 
-## Tronçonneuses / taille-haies (famille Bois) — 35 fiches (25 photos ajoutées, 10 doutes, 0 déjà OK, 0 à traiter)
+## Tronçonneuses / taille-haies (famille Bois) — 35 lignes : 23 photos ajoutées, 10 doutes (sans photo), 0 déjà OK, 2 vignettes cassées retirées
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | STIHL | HE 615 / 715 | th015 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
 | STIHL | HEL 700 / 700 K | th016 | — | absente | ⚠️ doute — pas de photo : ancien taille-haies électrique STIHL (fiche vue éclatée) : aucune photo officielle sur stihl.fr, risque de confusion de modèle |
 
-## Débroussailleuses / taille-haies / perches — 109 fiches (67 photos ajoutées, 42 doutes, 0 déjà OK, 0 à traiter)
+## Débroussailleuses / taille-haies / perches — 109 lignes : 67 photos ajoutées, 42 doutes (sans photo), 0 déjà OK
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -180,7 +180,7 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Stihl | FS 280 K | am19-stihl-fs-280-k | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
 | Stihl | FS 310 | am19-stihl-fs-310 | — | absente | ⚠️ doute — pas de photo : ancien modèle STIHL (fiche vue éclatée), plus sur stihl.fr : photo exacte introuvable |
 
-## Tondeuses — 8 fiches (8 photos ajoutées, 0 doutes, 0 déjà OK, 0 à traiter)
+## Tondeuses — 8 lignes : 4 photos ajoutées, 0 doutes (sans photo), 0 déjà OK, 4 vignettes cassées retirées
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -193,7 +193,7 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Husqvarna | Husqvarna LB 144i avec batterie et chargeur | — | produit/husqvarna-lb-144i-avec-batterie-et-chargeur.html | 1 vignette secondaire cassée (404) | ✅ vignette cassée retirée (photo principale déjà bonne) |
 | Husqvarna | Husqvarna Tondeuse LB 144i | — | produit/husqvarna-tondeuse-lb-144i.html | 1 vignette secondaire cassée (404) | ✅ vignette cassée retirée (photo principale déjà bonne) |
 
-## Autoportées (accessoires Cub Cadet) — 4 fiches (0 photos ajoutées, 4 doutes, 0 déjà OK, 0 à traiter)
+## Autoportées (accessoires Cub Cadet) — 4 lignes : 0 photos ajoutées, 4 doutes (sans photo), 0 déjà OK
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -202,26 +202,26 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Cub Cadet | Lames mulching pour obturateur 196-550-000 | cc-196560000 | — | absente | ⚠️ doute — pas de photo : accessoire Cub Cadet absent de cubcadet.fr : aucune photo officielle de cette référence |
 | Cub Cadet | Lames mulching pour obturateur 196-551-000 | cc-196561000 | — | absente | ⚠️ doute — pas de photo : accessoire Cub Cadet absent de cubcadet.fr : aucune photo officielle de cette référence |
 
-## Robots tondeuses — 1 fiches (1 photos ajoutées, 0 doutes, 0 déjà OK, 0 à traiter)
+## Robots tondeuses — 1 lignes : 1 photos ajoutées, 0 doutes (sans photo), 0 déjà OK
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
 | Husqvarna | CEORA® 546 EPOS® | hg970467901 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-hg970467901.jpg) |
 
-## Micro-tracteurs — 1 fiches (0 photos ajoutées, 1 doutes, 0 déjà OK, 0 à traiter)
+## Micro-tracteurs — 1 lignes : 0 photos ajoutées, 1 doutes (sans photo), 0 déjà OK
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
 | Redexim | Redexim Power Box Rake 1500 | redexim-powerboxrake1500 | — | cassée (404) | ⚠️ doute — pas de photo : Power Box Rake 1500 retiré du site Redexim (seul le 800 reste) : photo exacte introuvable |
 
-## Machines diverses (pulvérisateurs / sableuses) — 2 fiches (0 photos ajoutées, 2 doutes, 0 déjà OK, 0 à traiter)
+## Machines diverses (pulvérisateurs / sableuses) — 2 lignes : 0 photos ajoutées, 2 doutes (sans photo), 0 déjà OK
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
 | Rink | Rink DS800 Jacobsen Truckster | rink-ds800jacobsentruckster | — | absente | ⚠️ doute — pas de photo : photo officielle Rink DS800 montée sur John Deere, pas sur Jacobsen Truckster : non mise |
 | Rink | Rink DS800 Toro Workman | rink-ds800toroworkman | — | absente | ⚠️ doute — pas de photo : photo officielle Rink DS800 montée sur John Deere, pas sur Toro Workman : non mise |
 
-## Quads et SSV — 51 fiches (0 photos ajoutées, 51 doutes, 0 déjà OK, 0 à traiter)
+## Quads et SSV — 51 lignes : 0 photos ajoutées, 51 doutes (sans photo), 0 déjà OK
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -277,7 +277,7 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Talaria | xXx Mini noire batterie 25Ah | dm-talaria-xxx-mini-noire-batterie-25ah | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
 | Vilkan | Accessoire remorque : Benne capacite 1000 kg | dm-vilkan-accessoire-remorque-benne-capacite-1000-kg | — | absente | ⚠️ doute — pas de photo : variante couleur/version de quad sans photo officielle du constructeur (seulement des photos de revendeurs) : non mise |
 
-## Brouettes / transporteurs — 5 fiches (2 photos ajoutées, 3 doutes, 0 déjà OK, 0 à traiter)
+## Brouettes / transporteurs — 5 lignes : 2 photos ajoutées, 3 doutes (sans photo), 0 déjà OK
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -287,7 +287,7 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | ISEKI | XG550DI | isekimt900032 | — | cassée (401) | ✅ photo ajoutée (img-produits/photo-isekimt900032.jpg) |
 | ISEKI | XG550DI-H | isekimt900033 | — | cassée (401) | ⚠️ doute — pas de photo : photo officielle iseki.fr marquée XG550DI-HA (le produit est XG550DI-H) : non mise |
 
-## Remorques — 36 fiches (32 photos ajoutées, 4 doutes, 0 déjà OK, 0 à traiter)
+## Remorques — 36 lignes : 31 photos ajoutées, 4 doutes (sans photo), 1 déjà OK
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -318,7 +318,7 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Sorel | Prolame PL214 | sorel-pl214 | produit/sorel-prolame-pl214.html | fiche : cassée (404) ; liste : déjà corrigée par am19-recherche.js | ✅ photo ajoutée sur la fiche (img-produits/rem-sorel-pl214.jpg, même photo que la liste) |
 | Sorel | Prolame PL236 | sorel-pl236 | produit/sorel-prolame-pl236.html | fiche : cassée (404) ; liste : déjà corrigée par am19-recherche.js | ✅ photo ajoutée sur la fiche (img-produits/rem-sorel-pl236.jpg, même photo que la liste) |
 | Sorel | Prolame PL263 | sorel-pl263 | produit/sorel-prolame-pl263.html | fiche : cassée (404) ; liste : déjà corrigée par am19-recherche.js | ✅ photo ajoutée sur la fiche (img-produits/rem-sorel-pl263.jpg, même photo que la liste) |
-| Sorel | Rustique R150 | sorel-r150 | — | fiche : cassée (404) ; liste : déjà corrigée par am19-recherche.js | ✅ photo ajoutée sur la fiche (img-produits/rem-sorel-r150.jpg, même photo que la liste) |
+| Sorel | Rustique R150 | sorel-r150 | — | fiche : cassée (404) ; liste : déjà corrigée par am19-recherche.js | OK — pas de fiche produit ; la liste affiche déjà la photo (am19-recherche.js) |
 | Sorel | Rustique R170 | sorel-r170 | produit/sorel-rustique-r170.html | fiche : cassée (404) ; liste : déjà corrigée par am19-recherche.js | ✅ photo ajoutée sur la fiche (img-produits/rem-sorel-r170.jpg, même photo que la liste) |
 | Sorel | Rustique R200 | sorel-r200 | produit/sorel-rustique-r200.html | fiche : cassée (404) ; liste : déjà corrigée par am19-recherche.js | ⚠️ doute — pas de photo : sur le site Sorel, la R200 est illustrée par la photo de la R210 : non mise (la liste affiche déjà une photo approchante, mise par une autre session) |
 | Sorel | Rustique R210 | sorel-r210 | produit/sorel-rustique-r210.html | fiche : cassée (404) ; liste : déjà corrigée par am19-recherche.js | ✅ photo ajoutée sur la fiche (img-produits/rem-sorel-r210.jpg, même photo que la liste) |
@@ -328,7 +328,7 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Sorel | Rustique R256 | sorel-r256 | produit/sorel-rustique-r256.html | fiche : cassée (404) ; liste : déjà corrigée par am19-recherche.js | ✅ photo ajoutée sur la fiche (img-produits/rem-sorel-r256.jpg, même photo que la liste) |
 | Sorel | Rustique R263 | sorel-r263 | produit/sorel-rustique-r263.html | fiche : cassée (404) ; liste : déjà corrigée par am19-recherche.js | ✅ photo ajoutée sur la fiche (img-produits/rem-sorel-r263.jpg, même photo que la liste) |
 
-## Équipements de protection / batteries — 11 fiches (0 photos ajoutées, 0 doutes, 11 déjà OK, 0 à traiter)
+## Équipements de protection / batteries — 11 lignes : 0 photos ajoutées, 0 doutes (sans photo), 11 déjà OK
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
@@ -343,3 +343,11 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Husqvarna | Husqvarna Caisse à batteries B1-UN | husq-b1un | produit/husqvarna-caisse-a-batteries-b1-un.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
 | Husqvarna | Husqvarna PS300C alimentation / chargeur | husq-ps300c | produit/husqvarna-ps300c-alimentation-chargeur.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
 | Husqvarna | Husqvarna Power Pack C1000X4 | husq-powerpackc1000x4 | produit/husqvarna-power-pack-c1000x4.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+
+
+## Fichiers à déposer (FileZilla, même arborescence que le site)
+
+- Racine : `am19-sync.js`, `cat-brouettes.js`, `cat-debroussailleuses.js`, `cat-robots.js`, `cat-souffleurs.js`, `cat-tondeuses.js`, `cat-tronconneuses.js` (am19-sync.js : seulement 2 photos ISEKI ajoutées dans la table AM19_ISEKI_PHOTOS)
+- `img-produits/` : 111 photos `photo-*.jpg` (nouvelles)
+- `produit/` : 90 fiches (seule l'image change : balise img, vignettes, og:image, JSON-LD image)
+- Captures iPhone : `captures-photos/` (non à déposer)
