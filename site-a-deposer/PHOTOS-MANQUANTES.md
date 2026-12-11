@@ -1,0 +1,295 @@
+# Photos manquantes — site Alliance Motoculture 19
+
+Relevé du 11/12/2026 (fiches produits + listes des familles, contrôle iPhone Playwright : image absente, logo « sans photo » ou image cassée naturalWidth = 0).
+Photos prises sur le site officiel du constructeur, hébergées dans `img-produits/` (préfixe `photo-`).
+
+## Souffleurs — 16 fiches (14 photos ajoutées, 1 doutes, 1 déjà OK, 0 à traiter)
+
+| Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
+|---|---|---|---|---|---|
+| Echo | Souffleur Echo PB-2520 | echo-pb2520 | produit/souffleur-echo-pb-2520.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pb2520.jpg) |
+| Echo | Souffleur Echo PB-255-ES | echo-pb255es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pb255es.jpg) |
+| Echo | Souffleur Echo PB-2620 | echo-pb2620 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pb2620.jpg) |
+| Echo | Souffleur aspiro-broyeur Echo ES-250ES | echo-es250es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-es250es.jpg) |
+| Echo | Souffleur aspiro-broyeur Echo ES-255ES | echo-es255es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-es255es.jpg) |
+| Echo | Souffleur à batterie Echo DPB-2500 | echo-dpb2500 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dpb2500.jpg) |
+| Echo | Souffleur à batterie Echo DPB-2600 | echo-dpb2600 | produit/souffleur-a-batterie-echo-dpb-2600.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dpb2600.jpg) |
+| Echo | Souffleur à batterie Echo DPB-310 | echo-dpb310 | produit/souffleur-a-batterie-echo-dpb-310.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dpb310.jpg) |
+| Echo | Souffleur à dos Echo PB-580 | echo-pb580 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pb580.jpg) |
+| Echo | Souffleur à dos Echo PB-5810T | echo-pb5810t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pb5810t.jpg) |
+| Echo | Souffleur à dos Echo PB-760LN | echo-pb760ln | — | cassée (404) | ⚠️ doute — pas de photo : PB-760LN absent du site Echo (fin de série), aucune photo officielle sûre |
+| Echo | Souffleur à dos Echo PB-770 | echo-pb770 | produit/souffleur-a-dos-echo-pb-770.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pb770.jpg) |
+| Echo | Souffleur à dos Echo PB-7910T | echo-pb7910t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pb7910t.jpg) |
+| Echo | Souffleur à dos Echo PB-8010 | echo-pb8010 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pb8010.jpg) |
+| Echo | Souffleur à dos Echo PB-9010T | echo-pb9010t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pb9010t.jpg) |
+| Husqvarna | Husqvarna 125B souffleur à main thermique | husq-125b | produit/husqvarna-125b-souffleur-a-main-thermique.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+
+## Tronçonneuses / taille-haies (famille Bois) — 33 fiches (23 photos ajoutées, 0 doutes, 0 déjà OK, 10 à traiter)
+
+| Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
+|---|---|---|---|---|---|
+| Echo | Scie d'élagage à batterie Echo DHS-3006 | echo-dhs3006 | produit/scie-d-elagage-a-batterie-echo-dhs-3006.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dhs3006.jpg) |
+| Echo | Tronçonneuse Echo CS-2511WES | echo-cs2511wes | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs2511wes.jpg) |
+| Echo | Tronçonneuse Echo CS-281WES | echo-cs281wes | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs281wes.jpg) |
+| Echo | Tronçonneuse Echo CS-310ES | echo-cs310es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs310es.jpg) |
+| Echo | Tronçonneuse Echo CS-3410 | echo-cs3410 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs3410.jpg) |
+| Echo | Tronçonneuse Echo CS-3510AC | echo-cs3510ac | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs3510ac.jpg) |
+| Echo | Tronçonneuse Echo CS-3510ES | echo-cs3510es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs3510es.jpg) |
+| Echo | Tronçonneuse Echo CS-352AC | echo-cs352ac | — | cassée (404) | ⏳ à traiter |
+| Echo | Tronçonneuse Echo CS-352ES | echo-cs352es | — | cassée (404) | ⏳ à traiter |
+| Echo | Tronçonneuse Echo CS-4310SX | echo-cs4310sx | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs4310sx.jpg) |
+| Echo | Tronçonneuse Echo CS-501SX | echo-cs501sx | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs501sx.jpg) |
+| Echo | Tronçonneuse Echo CS-590 | echo-cs590 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs590.jpg) |
+| Echo | Tronçonneuse Echo CS-621SX | echo-cs621sx | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs621sx.jpg) |
+| Echo | Tronçonneuse Echo CS-7310SX | echo-cs7310sx | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs7310sx.jpg) |
+| Echo | Tronçonneuse à batterie Echo DCS-2500 | echo-dcs2500 | produit/tronconneuse-a-batterie-echo-dcs-2500.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs2500.jpg) |
+| Echo | Tronçonneuse à batterie Echo DCS-310 | echo-dcs310 | produit/tronconneuse-a-batterie-echo-dcs-310.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs310.jpg) |
+| Echo | Tronçonneuse à batterie Echo DCS-3500 | echo-dcs3500 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs3500.jpg) |
+| Echo | Élagueuse Echo CS-2511TES | echo-cs2511tes | produit/elagueuse-echo-cs-2511tes.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs2511tes.jpg) |
+| Echo | Élagueuse Echo CS-2511TESC | echo-cs2511tesc | produit/elagueuse-echo-cs-2511tesc.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs2511tesc.jpg) |
+| Echo | Élagueuse Echo CS-280T | echo-cs280t | — | cassée (404) | ⏳ à traiter |
+| Echo | Élagueuse Echo CS-280TES | echo-cs280tes | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs280tes.jpg) |
+| Echo | Élagueuse Echo CS-280TESC | echo-cs280tesc | — | cassée (404) | ⏳ à traiter |
+| Echo | Élagueuse Echo CS-303T | echo-cs303t | produit/elagueuse-echo-cs-303t.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs303t.jpg) |
+| Echo | Élagueuse Echo CS-362TES | echo-cs362tes | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-cs362tes.jpg) |
+| Echo | Élagueuse à batterie Echo DCS-2500T | echo-dcs2500t | produit/elagueuse-a-batterie-echo-dcs-2500t.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs2500t.jpg) |
+| Echo | Élagueuse à batterie Echo DCS-3000T | echo-dcs3000t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs3000t.jpg) |
+| Echo | Élagueuse à batterie Echo DCS-3500T | echo-dcs3500t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dcs3500t.jpg) |
+| STIHL | HE 400 / 450 | th011 | — | absente | ⏳ à traiter |
+| STIHL | HE 500 / 550 | th012 | — | absente | ⏳ à traiter |
+| STIHL | HE 515 | th013 | — | absente | ⏳ à traiter |
+| STIHL | HE 600 / 700 | th014 | — | absente | ⏳ à traiter |
+| STIHL | HE 615 / 715 | th015 | — | absente | ⏳ à traiter |
+| STIHL | HEL 700 / 700 K | th016 | — | absente | ⏳ à traiter |
+
+## Débroussailleuses / taille-haies / perches — 109 fiches (67 photos ajoutées, 0 doutes, 0 déjà OK, 42 à traiter)
+
+| Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
+|---|---|---|---|---|---|
+| ECHO | PPA-AH-HD 40 | am19-echo-ppa-ah-hd-40 | — | absente | ⏳ à traiter |
+| Echo | Accessoire pour appareil multi-fonctions Echo DPAS-HCA | echo-dpashca | — | cassée (404) | ⏳ à traiter |
+| Echo | Accessoire pour appareil multi-fonctions Echo DPAS-PP | echo-dpaspp | — | cassée (404) | ⏳ à traiter |
+| Echo | Accessoire pour appareil multi-fonctions Echo DPAS-TRIM | echo-dpastrim | — | cassée (404) | ⏳ à traiter |
+| Echo | Accessoire pour appareil multi-fonctions Echo MTA-AH-HD | echo-mtaahhd | produit/accessoire-pour-appareil-multi-fonctions-echo-mta-ah-hd.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-mtaahhd.jpg) |
+| Echo | Accessoire pour appareil multi-fonctions Echo MTA-AHS-HD | echo-mtaahshd | produit/accessoire-pour-appareil-multi-fonctions-echo-mta-ahs-hd.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-mtaahshd.jpg) |
+| Echo | Accessoire pour appareil multi-fonctions Echo MTA-DAH | echo-mtadah | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-mtadah.jpg) |
+| Echo | Accessoire pour appareil multi-fonctions Echo MTA-DPP | echo-mtadpp | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-mtadpp.jpg) |
+| Echo | Accessoire pour appareil multi-fonctions Echo MTA-DTB | echo-mtadtb | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-mtadtb.jpg) |
+| Echo | Accessoire pour appareil multi-fonctions Echo MTA-LE/E | echo-mtalee | produit/accessoire-pour-appareil-multi-fonctions-echo-mta-le-e.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-mtalee.jpg) |
+| Echo | Accessoire pour appareil multi-fonctions Echo MTA-PB | echo-mtapb | produit/accessoire-pour-appareil-multi-fonctions-echo-mta-pb.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-mtapb.jpg) |
+| Echo | Accessoire pour appareil multi-fonctions Echo MTA-PP/E | echo-mtappe | produit/accessoire-pour-appareil-multi-fonctions-echo-mta-pp-e.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-mtappe.jpg) |
+| Echo | Accessoire taille-haies pour élagueuse sur perche Echo PPA-AHHD | echo-ppaahhd | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-ppaahhd.jpg) |
+| Echo | Appareil multi-fonctions Echo PAS-2620ES | echo-pas2620es | produit/appareil-multi-fonctions-echo-pas-2620es.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-pas2620es.jpg) |
+| Echo | Appareil multi-fonctions à batterie Echo DPAS-2600 | echo-dpas2600 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dpas2600.jpg) |
+| Echo | Appareil multi-fonctions à batterie Echo DPAS-300 | echo-dpas300 | — | cassée (404) | ⏳ à traiter |
+| Echo | Atomiseur Echo MB-5810 | echo-mb5810 | — | cassée (404) | ⏳ à traiter |
+| Echo | Coupe-bordures Echo GT-222ES | echo-gt222es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-gt222es.jpg) |
+| Echo | Coupe-bordures à batterie Echo DSRM-310 | echo-dsrm310 | produit/coupe-bordures-a-batterie-echo-dsrm-310.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dsrm310.jpg) |
+| Echo | Coupe-bordures à batterie Echo DTT-2100 | echo-dtt2100 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dtt2100.jpg) |
+| Echo | Débroussailleuse Echo SRM-222ES/L | echo-srm222esl | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm222esl.jpg) |
+| Echo | Débroussailleuse Echo SRM-222ES/U | echo-srm222esu | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm222esu.jpg) |
+| Echo | Débroussailleuse Echo SRM-237/L | echo-srm237l | produit/debroussailleuse-echo-srm-237-l.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm237l.jpg) |
+| Echo | Débroussailleuse Echo SRM-237/U | echo-srm237u | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm237u.jpg) |
+| Echo | Débroussailleuse Echo SRM-237TES/L | echo-srm237tesl | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm237tesl.jpg) |
+| Echo | Débroussailleuse Echo SRM-237TES/U | echo-srm237tesu | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm237tesu.jpg) |
+| Echo | Débroussailleuse Echo SRM-2620TES/L | echo-srm2620tesl | — | cassée (404) | ⏳ à traiter |
+| Echo | Débroussailleuse Echo SRM-2620TES/U | echo-srm2620tesu | — | cassée (404) | ⏳ à traiter |
+| Echo | Débroussailleuse Echo SRM-2621TES/L | echo-srm2621tesl | produit/debroussailleuse-echo-srm-2621tes-l.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm2621tesl.jpg) |
+| Echo | Débroussailleuse Echo SRM-2621TES/U | echo-srm2621tesu | produit/debroussailleuse-echo-srm-2621tes-u.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm2621tesu.jpg) |
+| Echo | Débroussailleuse Echo SRM-267/U | echo-srm267u | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm267u.jpg) |
+| Echo | Débroussailleuse Echo SRM-301TES/U | echo-srm301tesu | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm301tesu.jpg) |
+| Echo | Débroussailleuse Echo SRM-3021TES/L | echo-srm3021tesl | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm3021tesl.jpg) |
+| Echo | Débroussailleuse Echo SRM-3021TES/U | echo-srm3021tesu | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm3021tesu.jpg) |
+| Echo | Débroussailleuse Echo SRM-3611T/L | echo-srm3611tl | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm3611tl.jpg) |
+| Echo | Débroussailleuse Echo SRM-3611T/U | echo-srm3611tu | produit/debroussailleuse-echo-srm-3611t-u.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm3611tu.jpg) |
+| Echo | Débroussailleuse Echo SRM-420ES-LW/U | echo-srm420eslwu | produit/debroussailleuse-echo-srm-420es-lw-u.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm420eslwu.jpg) |
+| Echo | Débroussailleuse Echo SRM-420ES/U | echo-srm420esu | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm420esu.jpg) |
+| Echo | Débroussailleuse Echo SRM-520ES/U | echo-srm520esu | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-srm520esu.jpg) |
+| Echo | Débroussailleuse forestière Echo BCLS-520ES | echo-bcls520es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-bcls520es.jpg) |
+| Echo | Débroussailleuse à batterie Echo DSRM-2400L | echo-dsrm2400l | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dsrm2400l.jpg) |
+| Echo | Débroussailleuse à batterie Echo DSRM-2400U | echo-dsrm2400u | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dsrm2400u.jpg) |
+| Echo | Débroussailleuse à batterie Echo DSRM-2600/L | echo-dsrm2600l | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dsrm2600l.jpg) |
+| Echo | Débroussailleuse à batterie Echo DSRM-2600/U | echo-dsrm2600u | produit/debroussailleuse-a-batterie-echo-dsrm-2600-u.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dsrm2600u.jpg) |
+| Echo | Débroussailleuse à batterie Echo DSRM-3500L | echo-dsrm3500l | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dsrm3500l.jpg) |
+| Echo | Débroussailleuse à batterie Echo DSRM-3500U | echo-dsrm3500u | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dsrm3500u.jpg) |
+| Echo | Débroussailleuse à dos Echo RM-3020T | echo-rm3020t | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-rm3020t.jpg) |
+| Echo | Débroussailleuse à dos Echo RM-520ES | echo-rm520es | produit/debroussailleuse-a-dos-echo-rm-520es.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-rm520es.jpg) |
+| Echo | Découpeuse Echo CSG-7410ES | echo-csg7410es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-csg7410es.jpg) |
+| Echo | Rallonge pour appareil multi-fonctions Echo MTA-3XT | echo-mta3xt | — | cassée (404) | ⏳ à traiter |
+| Echo | Taille-haies Echo HC-2020 | echo-hc2020 | produit/taille-haies-echo-hc-2020.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hc2020.jpg) |
+| Echo | Taille-haies Echo HC-2020R | echo-hc2020r | produit/taille-haies-echo-hc-2020r.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hc2020r.jpg) |
+| Echo | Taille-haies Echo HC-2320 | echo-hc2320 | produit/taille-haies-echo-hc-2320.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hc2320.jpg) |
+| Echo | Taille-haies Echo HC-2810ESR | echo-hc2810esr | produit/taille-haies-echo-hc-2810esr.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hc2810esr.jpg) |
+| Echo | Taille-haies Echo HCR-165ES | echo-hcr165es | produit/taille-haies-echo-hcr-165es.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hcr165es.jpg) |
+| Echo | Taille-haies Echo HCR-185ES | echo-hcr185es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hcr185es.jpg) |
+| Echo | Taille-haies Echo HCS-2810ES | echo-hcs2810es | produit/taille-haies-echo-hcs-2810es.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hcs2810es.jpg) |
+| Echo | Taille-haies Echo HCS-3210ES | echo-hcs3210es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hcs3210es.jpg) |
+| Echo | Taille-haies Echo HCS-3810ES | echo-hcs3810es | produit/taille-haies-echo-hcs-3810es.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hcs3810es.jpg) |
+| Echo | Taille-haies sur perche Echo HCA-236ES-LW | echo-hca236eslw | produit/taille-haies-sur-perche-echo-hca-236es-lw.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hca236eslw.jpg) |
+| Echo | Taille-haies sur perche Echo HCA-2620ES-HD | echo-hca2620eshd | produit/taille-haies-sur-perche-echo-hca-2620es-hd.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hca2620eshd.jpg) |
+| Echo | Taille-haies sur perche Echo HCAS-236ES-LW | echo-hcas236eslw | produit/taille-haies-sur-perche-echo-hcas-236es-lw.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hcas236eslw.jpg) |
+| Echo | Taille-haies sur perche Echo HCAS-2620ES-HD | echo-hcas2620eshd | produit/taille-haies-sur-perche-echo-hcas-2620es-hd.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-hcas2620eshd.jpg) |
+| Echo | Taille-haies sur perche à batterie Echo DHCA-2600HD | echo-dhca2600hd | produit/taille-haies-sur-perche-a-batterie-echo-dhca-2600hd.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dhca2600hd.jpg) |
+| Echo | Taille-haies sur perche à batterie Echo DHCA-310 | echo-dhca310 | produit/taille-haies-sur-perche-a-batterie-echo-dhca-310.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dhca310.jpg) |
+| Echo | Taille-haies sur perche à batterie Echo DHCAS-2600HD | echo-dhcas2600hd | produit/taille-haies-sur-perche-a-batterie-echo-dhcas-2600hd.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dhcas2600hd.jpg) |
+| Echo | Taille-haies à batterie Echo DHC-2200R | echo-dhc2200r | produit/taille-haies-a-batterie-echo-dhc-2200r.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dhc2200r.jpg) |
+| Echo | Taille-haies à batterie Echo DHC-2800R | echo-dhc2800r | produit/taille-haies-a-batterie-echo-dhc-2800r.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dhc2800r.jpg) |
+| Echo | Taille-haies à batterie Echo DHC-310 | echo-dhc310 | produit/taille-haies-a-batterie-echo-dhc-310.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dhc310.jpg) |
+| Echo | Taille-haies à batterie Echo DHCS-2800 | echo-dhcs2800 | produit/taille-haies-a-batterie-echo-dhcs-2800.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dhcs2800.jpg) |
+| Echo | Élagueuse sur perche Echo PPF-236ES | echo-ppf236es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-ppf236es.jpg) |
+| Echo | Élagueuse sur perche Echo PPT-236ES | echo-ppt236es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-ppt236es.jpg) |
+| Echo | Élagueuse sur perche Echo PPT-2620ES | echo-ppt2620es | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-ppt2620es.jpg) |
+| Echo | Élagueuse sur perche Echo PPT-2620HES | echo-ppt2620hes | produit/elagueuse-sur-perche-echo-ppt-2620hes.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-ppt2620hes.jpg) |
+| Echo | Élagueuse sur perche à batterie Echo DPPF-310 | echo-dppf310 | produit/elagueuse-sur-perche-a-batterie-echo-dppf-310.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dppf310.jpg) |
+| Echo | Élagueuse sur perche à batterie Echo DPPT-2600LW | echo-dppt2600lw | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dppt2600lw.jpg) |
+| ISEKI | Débroussailleuse ISEKI IBCF33W | isekiro900008 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | Débroussailleuse ISEKI IBCF48W | isekiro900009 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | Débroussailleuse ISEKI IBCN26S | isekiro900004 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | Débroussailleuse ISEKI IBCN26W | isekiro900005 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | Débroussailleuse ISEKI IBCN33W | isekiro900006 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | Débroussailleuse ISEKI IBCN48W | isekiro900007 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | Débroussailleuse ISEKI IKBC48S | isekiro900010 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | Débroussailleuse ISEKI IMAT21S | isekiro900011 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | Débroussailleuse ISEKI IMAT26S | isekiro900012 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | Débroussailleuse ISEKI ITCR21S | isekiro900001 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | Débroussailleuse ISEKI ITRC21S | isekiro900002 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | Débroussailleuse ISEKI ITRC26S | isekiro900003 | — | cassée (401) | ⏳ à traiter |
+| Orec | SH50C | am19-orec-sh50c | — | absente | ⏳ à traiter |
+| Orec | SH72H | am19-orec-sh72h | — | absente | ⏳ à traiter |
+| Orec | SR600 | am19-orec-sr600 | — | absente | ⏳ à traiter |
+| Stihl | FS 130 | am19-stihl-fs-130 | — | absente | ⏳ à traiter |
+| Stihl | FS 130 R | am19-stihl-fs-130-r | — | absente | ⏳ à traiter |
+| Stihl | FS 150 | am19-stihl-fs-150 | — | absente | ⏳ à traiter |
+| Stihl | FS 151 | am19-stihl-fs-151 | — | absente | ⏳ à traiter |
+| Stihl | FS 180 | am19-stihl-fs-180 | — | absente | ⏳ à traiter |
+| Stihl | FS 200 (4109) | am19-stihl-fs-200-4109 | — | absente | ⏳ à traiter |
+| Stihl | FS 200 (4134) | am19-stihl-fs-200-4134 | — | absente | ⏳ à traiter |
+| Stihl | FS 200 R | am19-stihl-fs-200-r | — | absente | ⏳ à traiter |
+| Stihl | FS 202 | am19-stihl-fs-202 | — | absente | ⏳ à traiter |
+| Stihl | FS 220 K | am19-stihl-fs-220-k | — | absente | ⏳ à traiter |
+| Stihl | FS 240 RC-E | am19-stihl-fs-240-rc-e | — | absente | ⏳ à traiter |
+| Stihl | FS 250 R | am19-stihl-fs-250-r | — | absente | ⏳ à traiter |
+| Stihl | FS 260 | am19-stihl-fs-260 | — | absente | ⏳ à traiter |
+| Stihl | FS 260 C-E | am19-stihl-fs-260-c-e | — | absente | ⏳ à traiter |
+| Stihl | FS 260 RC-E | am19-stihl-fs-260-rc-e | — | absente | ⏳ à traiter |
+| Stihl | FS 280 | am19-stihl-fs-280 | — | absente | ⏳ à traiter |
+| Stihl | FS 280 K | am19-stihl-fs-280-k | — | absente | ⏳ à traiter |
+| Stihl | FS 310 | am19-stihl-fs-310 | — | absente | ⏳ à traiter |
+
+## Tondeuses — 4 fiches (4 photos ajoutées, 0 doutes, 0 déjà OK, 0 à traiter)
+
+| Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
+|---|---|---|---|---|---|
+| Echo | Tondeuse à batterie Echo DLM-310/35P | echo-dlm31035p | produit/tondeuse-a-batterie-echo-dlm-310-35p.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dlm31035p.jpg) |
+| Echo | Tondeuse à batterie Echo DLM-310/46P | echo-dlm31046p | produit/tondeuse-a-batterie-echo-dlm-310-46p.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dlm31046p.jpg) |
+| Echo | Tondeuse à batterie Echo DLM-310/46SP | echo-dlm31046sp | produit/tondeuse-a-batterie-echo-dlm-310-46sp.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dlm31046sp.jpg) |
+| Echo | Tondeuse à batterie Echo DLM-5100SP | echo-dlm5100sp | produit/tondeuse-a-batterie-echo-dlm-5100sp.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dlm5100sp.jpg) |
+
+## Autoportées (accessoires Cub Cadet) — 4 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 4 à traiter)
+
+| Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
+|---|---|---|---|---|---|
+| Cub Cadet | Bidon d‘essence 10 litres | cc-196558603 | — | absente | ⏳ à traiter |
+| Cub Cadet | Kit d‘adaptation de la lame bull OEM-190-833 pour XT Series | cc-196584000 | — | absente | ⏳ à traiter |
+| Cub Cadet | Lames mulching pour obturateur 196-550-000 | cc-196560000 | — | absente | ⏳ à traiter |
+| Cub Cadet | Lames mulching pour obturateur 196-551-000 | cc-196561000 | — | absente | ⏳ à traiter |
+
+## Robots tondeuses — 1 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 1 à traiter)
+
+| Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
+|---|---|---|---|---|---|
+| Husqvarna | CEORA® 546 EPOS® | hg970467901 | — | cassée (404) | ⏳ à traiter |
+
+## Micro-tracteurs — 1 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 1 à traiter)
+
+| Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
+|---|---|---|---|---|---|
+| Redexim | Redexim Power Box Rake 1500 | redexim-powerboxrake1500 | — | cassée (404) | ⏳ à traiter |
+
+## Machines diverses (pulvérisateurs / sableuses) — 2 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 2 à traiter)
+
+| Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
+|---|---|---|---|---|---|
+| Rink | Rink DS800 Jacobsen Truckster | rink-ds800jacobsentruckster | — | absente | ⏳ à traiter |
+| Rink | Rink DS800 Toro Workman | rink-ds800toroworkman | — | absente | ⏳ à traiter |
+
+## Quads et SSV — 50 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 50 à traiter)
+
+| Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
+|---|---|---|---|---|---|
+| Gruau | Remorquad remorque multifonction bennage hydraulique | dm-gruau-121 | — | absente | ⏳ à traiter |
+| Gruau | Tondo débroussailleuse portée 3 points 1200 à 1500 mm | dm-gruau-122 | — | absente | ⏳ à traiter |
+| Gruau | Tondoquad 1200 tondeuse débroussailleuse à fléaux pour quad | dm-gruau-120 | — | absente | ⏳ à traiter |
+| Hytrack | HY 110 ST 107cc blanc | dm-hytrack-hy-110-st-107cc-blanc | — | absente | ⏳ à traiter |
+| Hytrack | HY 110 ST 107cc noir | dm-hytrack-hy-110-st-107cc-noir | — | absente | ⏳ à traiter |
+| Hytrack | HY 110X bleu | dm-hytrack-hy-110x-bleu | — | absente | ⏳ à traiter |
+| Hytrack | HY 110X rouge | dm-hytrack-hy-110x-rouge | — | absente | ⏳ à traiter |
+| Hytrack | HY 200ST 177cc 4x2 blanc T3b | dm-hytrack-hy-200st-177cc-4x2-blanc-t3b | — | absente | ⏳ à traiter |
+| Hytrack | HY 35EV quad électrique enfant rouge | dm-hytrack-hy-35ev-quad-lectrique-enfant-rouge | — | absente | ⏳ à traiter |
+| Hytrack | HY 500X 4x4 noir 493cc | dm-hytrack-hy-500x-4x4-noir-493cc | — | absente | ⏳ à traiter |
+| Hytrack | HY 550X EPS 4x4 noir 493cc | dm-hytrack-hy-550x-eps-4x4-noir-493cc | — | absente | ⏳ à traiter |
+| Hytrack | HY 650X EPS 4x4 gris 580cc | dm-hytrack-hy-650x-eps-4x4-gris-580cc | — | absente | ⏳ à traiter |
+| Hytrack | Jobber EV10 électrique 4x4 sable | dm-hytrack-jobber-ev10-lectrique-4x4-sable | — | absente | ⏳ à traiter |
+| Hytrack | Jobber EV5 électrique 4x2 5kW blanc Euro 4 | dm-hytrack-jobber-ev5-lectrique-4x2-5kw-blanc-euro-4 | — | absente | ⏳ à traiter |
+| Hytrack | Jobber EV5 électrique 4x2 Full option vert Euro 4 | dm-hytrack-jobber-ev5-lectrique-4x2-full-option-vert-euro-4 | — | absente | ⏳ à traiter |
+| Hytrack | MP4 quad électrique 4x2 blanc | dm-hytrack-mp4-quad-lectrique-4x2-blanc | — | absente | ⏳ à traiter |
+| Hytrack | MP4-8 EPS quad électrique 4x4 noir | dm-hytrack-mp4-8-eps-quad-lectrique-4x4-noir | — | absente | ⏳ à traiter |
+| Masai | A 500IX 471cc 4x4 noir T3 | dm-masai-a-500ix-471cc-4x4-noir-t3 | — | absente | ⏳ à traiter |
+| Masai | A 500IX EPS 471cc 4x4 rouge T3 | dm-masai-a-500ix-eps-471cc-4x4-rouge-t3 | — | absente | ⏳ à traiter |
+| Masai | A 550IX 546cc 4x4 noir Euro 4 | dm-masai-a-550ix-546cc-4x4-noir-euro-4 | — | absente | ⏳ à traiter |
+| Masai | A 550IX EPS 546cc 4x4 blanc Euro 4 | dm-masai-a-550ix-eps-546cc-4x4-blanc-euro-4 | — | absente | ⏳ à traiter |
+| Masai | A 750IX EPS 686cc 4x4 rouge | dm-masai-a-750ix-eps-686cc-4x4-rouge | — | absente | ⏳ à traiter |
+| Masai | Moto Furious 50cc rouge | dm-masai-moto-furious-50cc-rouge | — | absente | ⏳ à traiter |
+| Masai | Moto Furious Racing 125cc ABS blanc et rouge | dm-masai-moto-furious-racing-125cc-abs-blanc-et-rouge | — | absente | ⏳ à traiter |
+| Masai | Moto Razer 50cc blanche | dm-masai-moto-razer-50cc-blanche | — | absente | ⏳ à traiter |
+| Masai | Moto Rider 50cc noire | dm-masai-moto-rider-50cc-noire | — | absente | ⏳ à traiter |
+| Masai | Moto Vision 50cc électrique 3000W blanche | dm-masai-moto-vision-50cc-lectrique-3000w-blanche | — | absente | ⏳ à traiter |
+| Masai | Moto Vision électrique 5kW noire | dm-masai-moto-vision-lectrique-5kw-noire | — | absente | ⏳ à traiter |
+| Masai | Moto X-Ray 125cc noire | dm-masai-moto-x-ray-125cc-noire | — | absente | ⏳ à traiter |
+| Masai | Moto X-Ray 50cc noire | dm-masai-moto-x-ray-50cc-noire | — | absente | ⏳ à traiter |
+| Masai | S50 50cc noir (non homologué route) | dm-masai-s50-50cc-noir-non-homologu-route | — | absente | ⏳ à traiter |
+| Masai | S50 50cc rouge (non homologué route) | dm-masai-s50-50cc-rouge-non-homologu-route | — | absente | ⏳ à traiter |
+| Masai | X 300 SSV 250cc 4x2 noir (stock limité) | dm-masai-x-300-ssv-250cc-4x2-noir-stock-limit | — | absente | ⏳ à traiter |
+| Surron | Light Bee X Off Road violet 3000W 40Ah | dm-surron-light-bee-x-off-road-violet-3000w-40ah | — | absente | ⏳ à traiter |
+| TGB | Blade 550 FLX EPS 503cc noir | dm-tgb-blade-550-flx-eps-503cc-noir | — | absente | ⏳ à traiter |
+| TGB | Blade 600 LTX ABS 561cc noir mat | dm-tgb-blade-600-ltx-abs-561cc-noir-mat | — | absente | ⏳ à traiter |
+| TGB | Blade 600 LTX EPS 561cc gris | dm-tgb-blade-600-ltx-eps-561cc-gris | — | absente | ⏳ à traiter |
+| TGB | Blade 600 SEX EPS 561cc gris | dm-tgb-blade-600-sex-eps-561cc-gris | — | absente | ⏳ à traiter |
+| TGB | Blade 600 SEX EPS 561cc noir Candy | dm-tgb-blade-600-sex-eps-561cc-noir-candy | — | absente | ⏳ à traiter |
+| TGB | Scooter Bullet 50cc noir | dm-tgb-scooter-bullet-50cc-noir | — | absente | ⏳ à traiter |
+| Talaria | Komodo L3e blanc | dm-talaria-komodo-l3e-blanc | — | absente | ⏳ à traiter |
+| Talaria | Komodo L3e noir | dm-talaria-komodo-l3e-noir | — | absente | ⏳ à traiter |
+| Talaria | Sting 3000 Off Road noire | dm-talaria-sting-3000-off-road-noire | — | absente | ⏳ à traiter |
+| Talaria | Sting 4000 ABS noire | dm-talaria-sting-4000-abs-noire | — | absente | ⏳ à traiter |
+| Talaria | Sting Pro Offroad noire | dm-talaria-sting-pro-offroad-noire | — | absente | ⏳ à traiter |
+| Talaria | Sting Pro noire | dm-talaria-sting-pro-noire | — | absente | ⏳ à traiter |
+| Talaria | Sting TL4000 V2 noire édition limitée | dm-talaria-sting-tl4000-v2-noire-dition-limite | — | absente | ⏳ à traiter |
+| Talaria | XXX TL2500 homologuée 40A | dm-talaria-xxx-tl2500-homologue-40a | — | absente | ⏳ à traiter |
+| Talaria | xXx Mini noire batterie 25Ah | dm-talaria-xxx-mini-noire-batterie-25ah | — | absente | ⏳ à traiter |
+| Vilkan | Accessoire remorque : Benne capacite 1000 kg | dm-vilkan-accessoire-remorque-benne-capacite-1000-kg | — | absente | ⏳ à traiter |
+
+## Brouettes / transporteurs — 5 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 5 à traiter)
+
+| Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
+|---|---|---|---|---|---|
+| ISEKI | XG25 | isekimt900029 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | XG35 | isekimt900030 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | XG500D | isekimt900031 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | XG550DI | isekimt900032 | — | cassée (401) | ⏳ à traiter |
+| ISEKI | XG550DI-H | isekimt900033 | — | cassée (401) | ⏳ à traiter |
+
+## Équipements de protection / batteries — 11 fiches (0 photos ajoutées, 0 doutes, 11 déjà OK, 0 à traiter)
+
+| Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
+|---|---|---|---|---|---|
+| Husqvarna | Husqvarna 40-B140 batterie 36 V | husq-40b140 | produit/husqvarna-40-b140-batterie-36-v.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+| Husqvarna | Husqvarna Armoire de chargement de batteries L, 230 V | husq-armoirel230v | produit/husqvarna-armoire-de-chargement-de-batteries-l-230-v.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+| Husqvarna | Husqvarna Armoire de chargement de batteries L, 400 V | husq-armoirel400v | produit/husqvarna-armoire-de-chargement-de-batteries-l-400-v.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+| Husqvarna | Husqvarna Armoire de chargement de batteries M, 230 V | husq-armoirem230v | produit/husqvarna-armoire-de-chargement-de-batteries-m-230-v.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+| Husqvarna | Husqvarna Armoire de chargement de batteries M, 400 V | husq-armoirem400v | produit/husqvarna-armoire-de-chargement-de-batteries-m-400-v.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+| Husqvarna | Husqvarna Aspire™ P4A 18-B45 batterie 18 V 2,5 Ah | husq-p4a18b45 | produit/husqvarna-aspire-p4a-18-b45-batterie-18-v-2-5-ah.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+| Husqvarna | Husqvarna Aspire™ P4A 18-C70 chargeur 18 V | husq-p4a18c70 | produit/husqvarna-aspire-p4a-18-c70-chargeur-18-v.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+| Husqvarna | Husqvarna BLi10 batterie 36 V | husq-bli10 | produit/husqvarna-bli10-batterie-36-v.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+| Husqvarna | Husqvarna Caisse à batteries B1-UN | husq-b1un | produit/husqvarna-caisse-a-batteries-b1-un.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+| Husqvarna | Husqvarna PS300C alimentation / chargeur | husq-ps300c | produit/husqvarna-ps300c-alimentation-chargeur.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
+| Husqvarna | Husqvarna Power Pack C1000X4 | husq-powerpackc1000x4 | produit/husqvarna-power-pack-c1000x4.html | cassée (403) | OK — s'affiche dans le navigateur (vérifié Playwright), rien à faire |
