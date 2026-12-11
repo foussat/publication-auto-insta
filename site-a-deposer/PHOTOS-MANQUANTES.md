@@ -185,20 +185,20 @@ Photos prises sur le site officiel du constructeur, hébergées dans `img-produi
 | Echo | Tondeuse à batterie Echo DLM-310/46SP | echo-dlm31046sp | produit/tondeuse-a-batterie-echo-dlm-310-46sp.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dlm31046sp.jpg) |
 | Echo | Tondeuse à batterie Echo DLM-5100SP | echo-dlm5100sp | produit/tondeuse-a-batterie-echo-dlm-5100sp.html | cassée (404) | ✅ photo ajoutée (img-produits/photo-echo-dlm5100sp.jpg) |
 
-## Autoportées (accessoires Cub Cadet) — 4 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 4 à traiter)
+## Autoportées (accessoires Cub Cadet) — 4 fiches (0 photos ajoutées, 4 doutes, 0 déjà OK, 0 à traiter)
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
-| Cub Cadet | Bidon d‘essence 10 litres | cc-196558603 | — | absente | ⏳ à traiter |
-| Cub Cadet | Kit d‘adaptation de la lame bull OEM-190-833 pour XT Series | cc-196584000 | — | absente | ⏳ à traiter |
-| Cub Cadet | Lames mulching pour obturateur 196-550-000 | cc-196560000 | — | absente | ⏳ à traiter |
-| Cub Cadet | Lames mulching pour obturateur 196-551-000 | cc-196561000 | — | absente | ⏳ à traiter |
+| Cub Cadet | Bidon d‘essence 10 litres | cc-196558603 | — | absente | ⚠️ doute — pas de photo : accessoire Cub Cadet absent de cubcadet.fr : aucune photo officielle de cette référence |
+| Cub Cadet | Kit d‘adaptation de la lame bull OEM-190-833 pour XT Series | cc-196584000 | — | absente | ⚠️ doute — pas de photo : accessoire Cub Cadet absent de cubcadet.fr : aucune photo officielle de cette référence |
+| Cub Cadet | Lames mulching pour obturateur 196-550-000 | cc-196560000 | — | absente | ⚠️ doute — pas de photo : accessoire Cub Cadet absent de cubcadet.fr : aucune photo officielle de cette référence |
+| Cub Cadet | Lames mulching pour obturateur 196-551-000 | cc-196561000 | — | absente | ⚠️ doute — pas de photo : accessoire Cub Cadet absent de cubcadet.fr : aucune photo officielle de cette référence |
 
-## Robots tondeuses — 1 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 1 à traiter)
+## Robots tondeuses — 1 fiches (1 photos ajoutées, 0 doutes, 0 déjà OK, 0 à traiter)
 
 | Marque | Référence / produit | id catalogue | Fiche (slug) | État au départ | Résultat |
 |---|---|---|---|---|---|
-| Husqvarna | CEORA® 546 EPOS® | hg970467901 | — | cassée (404) | ⏳ à traiter |
+| Husqvarna | CEORA® 546 EPOS® | hg970467901 | — | cassée (404) | ✅ photo ajoutée (img-produits/photo-hg970467901.jpg) |
 
 ## Micro-tracteurs — 1 fiches (0 photos ajoutées, 0 doutes, 0 déjà OK, 1 à traiter)
 
