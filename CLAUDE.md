@@ -28,7 +28,6 @@ Réponds toujours en français, simplement. Il écrit souvent depuis son télép
 ## 4. Normes de publication (sur CHAQUE publication)
 - Visuel 1080×1350 avec, **en bas, la carte habituelle** : la plaque ancienne « Alliance Motoculture 19 ».
 - Publication d'une annonce d'un PRO / PARTENAIRE de Bourse aux Affaires (ex. Aire Immo Malemort) : son logo en petit **en bas à gauche** (Franck, 13/12, via le Bureau). Logos : dépôt kerix, livraisons/baa-logos/. Produits du magasin : la carte Alliance suffit.
-- Logo **Bourse aux Affaires** en petit **en bas à gauche** de chaque visuel produit / annonce, en plus de la carte Alliance (Franck, 13/12 : « avoir sur l'image le logo, même quand il y a la publication, en petit en bas à gauche »). Fichier : logo_bourseauxaffaires.png.
 - Texte qui finit par : « 👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr »
 - Adresse, téléphone 05 55 92 29 68 et lien du site dans les textes Facebook / Instagram.
 - **Google (fiche établissement)** : PAS de téléphone ni de hashtags dans le texte (sinon refus) ; bouton « Appeler » ou « En savoir plus » vers une page du site (un lien vers le site à chaque post).
