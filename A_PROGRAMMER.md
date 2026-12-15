@@ -200,3 +200,14 @@ Comparaison concurrents : en cours (agent), à appliquer : si un vendeur frança
 - Chaque lundi, relever AUSSI les offres ECHO (https://www.echotools.com/fr-FR/, gamme « coupe du bois et travaux sur arbres ») et les intégrer à la publication de la semaine (transmis le 09/12 par le Bureau Kerix, à confirmer par Franck).
 - 09/12/2026 ISEKI (isekifrance.wixsite.com/promo-iseki-france) : offres EGO 2026 valables jusqu'au 31/12/2026 (batterie 5 Ah offerte dès 899 € TTC ; 4 batteries 10 Ah offertes pour autoportée/zéro turn EGO ; pack 319 € offert pour robot Aura 2). Cashbacks ISEKI (tondeuses, élagueuse/sécateur) terminés (achats jusqu'au 30/04 et 15/05/2026). Visuel : offres_ego_2026-12-09.jpg.
 - 09/12/2026 ECHO (echotools.com/fr-FR) : aucune promotion affichée ; nouveauté souffleur à dos DPB-5900T.
+
+## Programme 16 → 23/12 (choix de Franck du 13/12 : fermeture Noël, robot 305, ECHO DCS-3500 ; PAS les idées cadeaux EGO)
+Instagram + Facebook, 18 h 15. Images : raw.githubusercontent.com/foussat/publication-auto-insta/a383bde…/<fichier>.
+| Date | Visuel | Texte |
+|---|---|---|
+| Mer. 16/12 | cadeau_1_robot305.jpg | voir CADEAUX_NOEL.md ligne Ven. 11 (robot 305, 959 € au lieu de 1 199 €, prix sans pose) |
+| Jeu. 17/12 | dcs3500_noel_2026-12-10.jpg | texte DCS-3500 « un client s'est fait plaisir » (sans prix) |
+| Ven. 18/12 | fermeture_fin_annee_2026.jpg | annonce fermeture 23/12 au soir → réouverture mardi 5/01 |
+| Mer. 23/12 19 h | fermeture_fin_annee_2026.jpg | « C'est parti pour les congés… réouverture mardi 5 janvier » |
+Fin de chaque texte : adresse + 05 55 92 29 68 + https://www.alliancemotoculture19.com + « 👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr » + hashtags locaux.
+État 16/12 00 h 35 : rien de programmé dans Metricool (la programmation demande l'autorisation de Franck à chaque post).
