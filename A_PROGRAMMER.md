@@ -211,3 +211,13 @@ Instagram + Facebook, 18 h 15. Images : raw.githubusercontent.com/foussat/public
 | Mer. 23/12 19 h | fermeture_fin_annee_2026.jpg | « C'est parti pour les congés… réouverture mardi 5 janvier » |
 Fin de chaque texte : adresse + 05 55 92 29 68 + https://www.alliancemotoculture19.com + « 👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr » + hashtags locaux.
 État 16/12 00 h 35 : rien de programmé dans Metricool (la programmation demande l'autorisation de Franck à chaque post).
+
+## Programme 20/12 → 04/01 (demande Franck 20/12 relayée : pièces TGB + fêtes)
+Instagram + Facebook 17 h 30, visuels du dépôt (commit 65bb04d).
+| Date | Visuel | Texte (fin habituelle : adresse, tél., lien site + Bourse aux Affaires) |
+|---|---|---|
+| Dim. 20/12 | site_pieces_tgb.jpg | Motoculture Brive : pièces TGB d'origine en ligne, 5 000+ références, vues éclatées par modèle (Blade, Target, Gunner…), prix affichés, envoi partout en France → https://www.alliancemotoculture19.com/pieces-tgb/?src=insta #quad #TGB #TGBBlade #piecesquad |
+| Mar. 22/12 | fermeture_fin_annee_2026.jpg | fermeture 23/12 au soir → réouverture mardi 5/01 |
+| Mer. 23/12 19 h | conges_noel_2026.jpg | « on est en congé », réouverture mardi 5/01 ; le site reste ouvert 24 h/24 pour les pièces TGB |
+| Ven. 01/01 | bonne_annee_2027.jpg | Bonne année 2027 |
+| Dim. 03/01 | site_pieces_tgb.jpg | Préparez votre quad pour 2027 : pièces TGB d'origine en ligne |
