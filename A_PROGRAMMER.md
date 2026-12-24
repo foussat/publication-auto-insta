@@ -102,6 +102,7 @@ Commande en ligne, envoi partout en France, ou retrait au magasin à Ussac.
 🔗 https://www.alliancemotoculture19.com
 
 ## Décisions de Franck
+- 10/12 : publication EGO (CS1401E 329 €, LM1702E-SP 850 €, tracteur sur commande) → Franck : « Non ça jamais ». NE PAS PUBLIER. Aucun prix modifié sans ordre de Franck.
 - 23/11/2026 : objectif « trouver Alliance Motoculture 19 avant AZMOTORS sur Google le 10/12 ». « Je ne veux pas payer » : AUCUNE publicité payante (Google Ads refusé). Uniquement le gratuit. « Gère seul jusqu'au 10. »
 - 23/11/2026 : mails envoyés (cartes revendeurs) : Husqvarna (Damien Blanchetière), ISEKI (C. Biberson), TGB via Deltamics (Cloé Herlin). Brouillon SGR resté dans Gmail (suppression refusée).
 - robots.txt corrigé à déposer par FileZilla : site-a-deposer/robots.txt.
@@ -204,3 +205,24 @@ Comparaison concurrents : en cours (agent), à appliquer : si un vendeur frança
 - Echo PB-9010T : 999 € TTC (meilleur prix constaté ailleurs 1 069 €). Visuel : offre_echo_pb9010t.jpg
 - Husqvarna 590BTS : 999 € TTC au lieu de 1 199 € (concurrent LG Motoculture 1 019,15 € + 7,90 € port ; ordre Franck 10/12 20 h). Visuel : offre_husqvarna_590bts.jpg
 - Validité : jusqu'au 24/12/2026. Lien : https://www.alliancemotoculture19.com/machines-souffleurs.html + https://www.bourseauxaffaires.fr
+
+## Programme 16 → 23/12 (choix de Franck du 13/12 : fermeture Noël, robot 305, ECHO DCS-3500 ; PAS les idées cadeaux EGO)
+Instagram + Facebook, 18 h 15. Images : raw.githubusercontent.com/foussat/publication-auto-insta/a383bde…/<fichier>.
+| Date | Visuel | Texte |
+|---|---|---|
+| Mer. 16/12 | cadeau_1_robot305.jpg | voir CADEAUX_NOEL.md ligne Ven. 11 (robot 305, 959 € au lieu de 1 199 €, prix sans pose) |
+| Jeu. 17/12 | dcs3500_noel_2026-12-10.jpg | texte DCS-3500 « un client s'est fait plaisir » (sans prix) |
+| Ven. 18/12 | fermeture_fin_annee_2026.jpg | annonce fermeture 23/12 au soir → réouverture mardi 5/01 |
+| Mer. 23/12 19 h | fermeture_fin_annee_2026.jpg | « C'est parti pour les congés… réouverture mardi 5 janvier » |
+Fin de chaque texte : adresse + 05 55 92 29 68 + https://www.alliancemotoculture19.com + « 👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr » + hashtags locaux.
+État 16/12 00 h 35 : rien de programmé dans Metricool (la programmation demande l'autorisation de Franck à chaque post).
+
+## Programme 20/12 → 04/01 (demande Franck 20/12 relayée : pièces TGB + fêtes)
+Instagram + Facebook 17 h 30, visuels du dépôt (commit 65bb04d).
+| Date | Visuel | Texte (fin habituelle : adresse, tél., lien site + Bourse aux Affaires) |
+|---|---|---|
+| Dim. 20/12 | site_pieces_tgb.jpg | Motoculture Brive : pièces TGB d'origine en ligne, 5 000+ références, vues éclatées par modèle (Blade, Target, Gunner…), prix affichés, envoi partout en France → https://www.alliancemotoculture19.com/pieces-tgb/?src=insta #quad #TGB #TGBBlade #piecesquad |
+| Mar. 22/12 | fermeture_fin_annee_2026.jpg | fermeture 23/12 au soir → réouverture mardi 5/01 |
+| Mer. 23/12 19 h | conges_noel_2026.jpg | « on est en congé », réouverture mardi 5/01 ; le site reste ouvert 24 h/24 pour les pièces TGB |
+| Ven. 01/01 | bonne_annee_2027.jpg | Bonne année 2027 |
+| Dim. 03/01 | site_pieces_tgb.jpg | Préparez votre quad pour 2027 : pièces TGB d'origine en ligne |
