@@ -243,6 +243,7 @@ Réouverture : mardi 5 janvier (décision Franck 10/12, DECISIONS.md kerix) ; le
 | Mar. 05/01 | 10 h 00 | reouverture_iseki_ego_2027-01-05.jpg | P7 Réouverture + ISEKI et EGO |
 
 Repoussés en fin de plan, NON publiés (prix à régler dans Kerix) : LM1702ESP, PPCX1000, SRA950FA, DB520L, ST1511ET PACK.
+État 24/12 03 h 58 : les 10 posts ci-dessus sont PROGRAMMÉS dans Metricool (Instagram + Facebook, lieu « Alliance Motoculture19 », Ussac ; images = raw GitHub du commit a93227c).
 Rien le lundi 04/01 (magasin fermé, aucun autre produit ISEKI / EGO publiable). Relire le stock Kerix le matin de chaque post ; vendu → remplacer le post.
 
 ### Textes (Instagram / Facebook)
