@@ -221,3 +221,21 @@ Instagram + Facebook 17 h 30, visuels du dépôt (commit 65bb04d).
 | Mer. 23/12 19 h | conges_noel_2026.jpg | « on est en congé », réouverture mardi 5/01 ; le site reste ouvert 24 h/24 pour les pièces TGB |
 | Ven. 01/01 | bonne_annee_2027.jpg | Bonne année 2027 |
 | Dim. 03/01 | site_pieces_tgb.jpg | Préparez votre quad pour 2027 : pièces TGB d'origine en ligne |
+
+## Programme janvier 2027 (prêt à programmer dès que Metricool est autorisé) — priorité ISEKI et EGO
+Prix de vente TTC lus dans Kerix le 18/12 (à relire la veille de chaque post ; jamais « en stock » sans stock Kerix > 0).
+| Date | Sujet | Prix Kerix TTC | Visuel |
+|---|---|---|---|
+| Lun. 04/01 | Réouverture mardi 5/01 + bonne année | — | bonne_annee_2027.jpg |
+| Mar. 05/01 | Révision robot Husqvarna 2027 | 175 € (+10 € si très sale) | revision_robot_husqvarna.jpg (à mettre à jour 175 €) |
+| Mer. 06/01 | Motobineuse ISEKI MB1925L | 798,90 € | à faire (photo ISEKI) |
+| Jeu. 07/01 | Tondeuse EGO LM1702E-SP 42 cm | 850 € | cadeau_5_tondeuse_ego.jpg (sans « Noël ») |
+| Ven. 08/01 | Pièces TGB en ligne | prix du site | site_pieces_tgb.jpg |
+| Sam. 09/01 | Quads TGB : offre « contactez-nous » jusqu'au 31/01 (sans montant, sans « en stock ») | — | à faire |
+| Lun. 11/01 | Motobineuse ISEKI MB440L | 479 € | à faire |
+| Mar. 12/01 | Taille-haie EGO HT2411E pack | 389 € | cadeau_3 (sans « Noël ») |
+| Mer. 13/01 | Autoportée ISEKI SXE222 PLUS HE105 | 6 534 € | à faire |
+| Jeu. 14/01 | Souffleur EGO LB6151E pack | 349 € | cadeau_4 (sans « Noël ») |
+| Ven. 15/01 | Pièce TGB du jour | prix du site | à faire |
+| puis | même rotation ISEKI / EGO / TGB jusqu'au 31/01 | | |
+Chaque texte : 1re ligne « motoculture + ville », adresse, 05 55 92 29 68, lien direct de la page du site (?src=insta / ?src=fb), « 👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr ».
