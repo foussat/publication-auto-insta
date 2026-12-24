@@ -221,3 +221,11 @@ Instagram + Facebook 17 h 30, visuels du dépôt (commit 65bb04d).
 | Mer. 23/12 19 h | conges_noel_2026.jpg | « on est en congé », réouverture mardi 5/01 ; le site reste ouvert 24 h/24 pour les pièces TGB |
 | Ven. 01/01 | bonne_annee_2027.jpg | Bonne année 2027 |
 | Dim. 03/01 | site_pieces_tgb.jpg | Préparez votre quad pour 2027 : pièces TGB d'origine en ligne |
+
+## 24/12/2026 — Reel quad TGB Farm 600 (publication du jour)
+Offre déjà décidée par Franck le 20/12 : 8 990 € TTC au lieu de 9 990 € TTC, 1 seul en stock (Kerix FARM600, stock 1, vérifié le 24/12). Prix valable jusqu'au 03/01/2027, puis nouveau prix prévu à partir du 04/01.
+| Date | Heure | Visuel | Réseaux |
+|---|---|---|---|
+| Jeu. 24/12 | 17 h 30 | tgb_farm600_noel_2412_reel.mp4 (affiche : tgb_farm600_noel_2412.jpg) | Reel Instagram + Facebook |
+Google : fiche établissement non reliée à Metricool, donc pas de post. Texte prêt : « Motoculture Ussac : quad TGB Farm 600 homologué route T3, benne basculante. 8 990 € TTC au lieu de 9 990 €, 1 seul en stock. » Bouton « En savoir plus » → https://www.alliancemotoculture19.com/offres.html
+Du 26/12 au 05/01 : publications déjà programmées dans Metricool (sauf le 04/01).
