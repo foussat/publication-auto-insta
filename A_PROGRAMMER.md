@@ -229,7 +229,7 @@ Prix de vente TTC lus dans Kerix le 18/12 (à relire la veille de chaque post ; 
 | Lun. 04/01 | Réouverture mardi 5/01 + bonne année | — | bonne_annee_2027.jpg |
 | Mar. 05/01 | Révision robot Husqvarna 2027 | 175 € (+10 € si très sale) | revision_robot_husqvarna.jpg (à mettre à jour 175 €) |
 | Mer. 06/01 | Motobineuse ISEKI MB1925L | 798,90 € | à faire (photo ISEKI) |
-| Jeu. 07/01 | Tondeuse EGO LM1702E-SP 42 cm | 850 € | cadeau_5_tondeuse_ego.jpg (sans « Noël ») |
+| Jeu. 07/01 | Cisaille EGO CHT2001E (LM1702E-SP retirée : prix à régler) | 99 € | cadeau_2 (sans « Noël ») |
 | Ven. 08/01 | Pièces TGB en ligne | prix du site | site_pieces_tgb.jpg |
 | Sam. 09/01 | Quads TGB : offre « contactez-nous » jusqu'au 31/01 (sans montant, sans « en stock ») | — | à faire |
 | Lun. 11/01 | Motobineuse ISEKI MB440L | 479 € | à faire |
