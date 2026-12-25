@@ -228,7 +228,7 @@ Prix de vente TTC lus dans Kerix le 18/12 (à relire la veille de chaque post ; 
 | Date | Sujet | Prix Kerix TTC | Visuel |
 |---|---|---|---|
 | Lun. 04/01 | Réouverture mardi 5/01 + bonne année | — | bonne_annee_2027.jpg |
-| Mar. 05/01 | Révision robot Husqvarna 2027 | 175 € (+10 € si très sale) | revision_robot_husqvarna.jpg (à mettre à jour 175 €) |
+| Mar. 05/01 | Révision robot Husqvarna 2027 | 162 € avant le 31/12/2027 (179 € ensuite), +20 € si très sale (DECISIONS 24/12, site/rdv) | revision_robot_husqvarna.jpg (à refaire en 162 €) |
 | Mer. 06/01 | Motobineuse ISEKI MB1925L | 798,90 € | à faire (photo ISEKI) |
 | Jeu. 07/01 | Cisaille EGO CHT2001E (LM1702E-SP retirée : prix à régler) | 99 € | cadeau_2 (sans « Noël ») |
 | Ven. 08/01 | Pièces TGB en ligne | prix du site | site_pieces_tgb.jpg |
@@ -242,5 +242,5 @@ Prix de vente TTC lus dans Kerix le 18/12 (à relire la veille de chaque post ; 
 Chaque texte : 1re ligne « motoculture + ville », adresse, 05 55 92 29 68, lien direct de la page du site (?src=insta / ?src=fb), « 👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr ».
 
 ## Février 2027 (rotation, à détailler la veille avec prix et stock Kerix du jour)
-Lundi ISEKI (motobineuses MB1925L / MB440L, autoportée SXE222) · Mardi EGO (cisaille, taille-haie, souffleur) · Mercredi pièce TGB du jour (lien direct fiche) · Jeudi ECHO (tronçonneuses / élagueuses en stock) · Vendredi quads TGB (offre « contactez-nous » terminée le 31/01 → sans offre) · Samedi Husqvarna (robots : préparation saison, révision 175 €) · Dimanche : rien ou Reel.
+Lundi ISEKI (motobineuses MB1925L / MB440L, autoportée SXE222) · Mardi EGO (cisaille, taille-haie, souffleur) · Mercredi pièce TGB du jour (lien direct fiche) · Jeudi ECHO (tronçonneuses / élagueuses en stock) · Vendredi quads TGB (offre « contactez-nous » terminée le 31/01 → sans offre) · Samedi Husqvarna (robots : préparation saison, révision 162 €) · Dimanche : rien ou Reel.
 Horaires d'hiver jusqu'au 28/02 (9h-12h / 14h-17h). Chaque texte : lien Alliance + Bourse aux Affaires, jamais « en stock » sans stock Kerix > 0.
