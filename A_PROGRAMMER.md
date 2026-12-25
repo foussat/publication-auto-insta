@@ -240,3 +240,11 @@ Prix de vente TTC lus dans Kerix le 18/12 (à relire la veille de chaque post ; 
 | Ven. 15/01 | Pièce TGB du jour | prix du site | à faire |
 | puis | même rotation ISEKI / EGO / TGB jusqu'au 31/01 | | |
 Chaque texte : 1re ligne « motoculture + ville », adresse, 05 55 92 29 68, lien direct de la page du site (?src=insta / ?src=fb), « 👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr ».
+
+## 25/12/2026 — Reel révision robot Husqvarna (publication du jour)
+Offre déjà décidée par Franck : 159 € TTC pour toute réservation avant le 31 décembre 2026, 175 € ensuite (forfait FOROHVA1 et page de rendez-vous relus le 25/12). Robot très sale : + 20 € (Franck, 24/12 ; remplace les 10 €). Jours libres en ligne à partir du 5/01.
+| Date | Heure | Visuel | Réseaux |
+|---|---|---|---|
+| Ven. 25/12 | 17 h 30 | revision_robot_2026-12-25_reel.mp4 (affiche : revision_robot_2026-12-25.jpg) | Reel Instagram + Facebook |
+
+Google : fiche établissement non reliée à Metricool, donc pas de post. Texte prêt : « Motoculture Brive : révision d'hiver de votre robot Husqvarna à 159 € TTC pour toute réservation avant le 31 décembre, 175 € ensuite. Lames neuves + 6 lames offertes. » Bouton « En savoir plus » → https://www.alliancemotoculture19.com
