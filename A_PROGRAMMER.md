@@ -240,3 +240,7 @@ Prix de vente TTC lus dans Kerix le 18/12 (à relire la veille de chaque post ; 
 | Ven. 15/01 | Pièce TGB du jour | prix du site | à faire |
 | puis | même rotation ISEKI / EGO / TGB jusqu'au 31/01 | | |
 Chaque texte : 1re ligne « motoculture + ville », adresse, 05 55 92 29 68, lien direct de la page du site (?src=insta / ?src=fb), « 👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr ».
+
+## Février 2027 (rotation, à détailler la veille avec prix et stock Kerix du jour)
+Lundi ISEKI (motobineuses MB1925L / MB440L, autoportée SXE222) · Mardi EGO (cisaille, taille-haie, souffleur) · Mercredi pièce TGB du jour (lien direct fiche) · Jeudi ECHO (tronçonneuses / élagueuses en stock) · Vendredi quads TGB (offre « contactez-nous » terminée le 31/01 → sans offre) · Samedi Husqvarna (robots : préparation saison, révision 175 €) · Dimanche : rien ou Reel.
+Horaires d'hiver jusqu'au 28/02 (9h-12h / 14h-17h). Chaque texte : lien Alliance + Bourse aux Affaires, jamais « en stock » sans stock Kerix > 0.
