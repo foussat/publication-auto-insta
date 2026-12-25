@@ -53,7 +53,7 @@ Réponds toujours en français, simplement. Il écrit souvent depuis son télép
 - Les décisions de Franck sont notées dans `A_PROGRAMMER.md`, section « Décisions ».
 
 ## 8. Infos magasin à jour
-- Horaires d'hiver (septembre → février) : du lundi au samedi, 9h-12h / 14h-17h. Été (mars → août) : du lundi au samedi, 8h30-12h / 14h-18h30. (Validé par Franck le 29/11.)
+- Horaires d'hiver (septembre → février) : du lundi au samedi, 9h-12h / 14h-17h. Été (mars → août) : du lundi au samedi, 8h30-12h / 14h-18h (fermeture 18 h, décision de Franck du 25/12 transmise par le Bureau). (Hiver validé par Franck le 29/11.)
 - Instagram : @alliance_motoculture19_ussac — point de départ le 29/11 : 438 abonnés, 911 abonnements, 721 vues sur 30 jours. Objectif : 1 000 abonnés au 24/12.
 - La bio et les horaires du profil Instagram ne peuvent être modifiés par aucun outil : je donne le texte exact à coller.
 
