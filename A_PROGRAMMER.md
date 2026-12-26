@@ -244,3 +244,14 @@ Chaque texte : 1re ligne « motoculture + ville », adresse, 05 55 92 29 68, lie
 ## Février 2027 (rotation, à détailler la veille avec prix et stock Kerix du jour)
 Lundi ISEKI (motobineuses MB1925L / MB440L, autoportée SXE222) · Mardi EGO (cisaille, taille-haie, souffleur) · Mercredi pièce TGB du jour (lien direct fiche) · Jeudi ECHO (tronçonneuses / élagueuses en stock) · Vendredi quads TGB (offre « contactez-nous » terminée le 31/01 → sans offre) · Samedi Husqvarna (robots : préparation saison, révision 162 €) · Dimanche : rien ou Reel.
 Horaires d'hiver jusqu'au 28/02 (9h-12h / 14h-17h). Chaque texte : lien Alliance + Bourse aux Affaires, jamais « en stock » sans stock Kerix > 0.
+
+## Textes types février → mai 2027 (prix Kerix lus le 25/12, À REVÉRIFIER le jour de la programmation ; « en stock » seulement si stock Kerix > 0)
+Fin commune : 📍 14 av. de la Gare, 19270 Ussac · 📞 05 55 92 29 68 · 🌐 https://www.alliancemotoculture19.com · 👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr · hashtags locaux (§4, §9). 1re ligne « Motoculture + ville » en tournant.
+- ISEKI MB440L (479 €) : « Motoculture à <ville> : la motobineuse ISEKI MB440L, légère et maniable pour préparer le potager de printemps. 479 € TTC, mise en route par notre atelier. »
+- ISEKI MB1925L (798,90 €) : « … la motobineuse ISEKI MB1925L, plus large et plus puissante pour les grandes parcelles. 798,90 € TTC. »
+- ISEKI SXE222 PLUS HE105 (6 534 €) : « … l'autoportée ISEKI SXE222 avec bac, pour les grands terrains : 6 534 € TTC, essai au magasin. » (mars-avril)
+- EGO cisaille CHT2001E (99 €), taille-haie HT2411E pack (389 €), souffleur LB6151E pack (349 €), coupe-bordures ST1301E (329 €) / ST1401E (399 €), batterie 10 Ah (559 €) : un post par produit, « une seule batterie 56 V pour tout le jardin ».
+- Husqvarna révision robot 2027 : « 162 € TTC pour toute réservation avant le 31/12/2027 (179 € ensuite), robot très sale + 20 €, rendez-vous en ligne https://erp-kerix.com/rdv/ » — jamais 175 €.
+- Pièces TGB : « vues éclatées et prix en ligne, 5 000+ références, envoi partout en France » → https://www.alliancemotoculture19.com/pieces-tgb/
+- ECHO : tronçonneuses / élagueuses en stock, prix Kerix du jour ; AUCUNE mention de frais de port ECHO (réponse ECHO attendue).
+- Aucune remise annoncée sans décision de Franck notée.
