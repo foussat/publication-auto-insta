@@ -264,7 +264,7 @@ Texte : pièce d'origine, envoi ou retrait à Ussac (près de Brive) · 🌐 htt
 
 ## Post Husqvarna « élagage / souffleur » — à publier avant le 31/12 (relevé du Bureau 26/12)
 Prix relus sur alliancemotoculture19.com le 26/12 à 9 h 20 : T435 dès 399 € TTC, 580BTS 949 € TTC. Kerix : aucune fiche → « sur commande ».
-Ne PAS utiliser offres_husqvarna_2026-12-09.jpg (R6V / R4 réservés à husqvarna.com). Visuel à faire (charte Alliance).
+Ne PAS utiliser offres_husqvarna_2026-12-09.jpg (R6V / R4 réservés à husqvarna.com). Visuel : husqvarna_t435_580bts_2026-12-26.jpg. PROGRAMMÉ (accord Metricool de Franck) : mardi 29/12 18 h, Facebook + Instagram, id 487121263. Google : pas encore.
 
 Instagram / Facebook :
 Motoculture Brive (19100) : élagueuse et souffleur Husqvarna à prix Alliance 🌳
