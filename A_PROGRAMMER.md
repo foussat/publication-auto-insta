@@ -279,3 +279,8 @@ Machines sur commande. Le magasin est en congés : commandes ouvertes, envois à
 Google (sans téléphone ni hashtags, bouton « En savoir plus » → page Husqvarna du site) :
 Motoculture Brive : élagueuse Husqvarna T435 à partir de 399 € TTC (au lieu de 549 €) et souffleur à dos 580BTS à 949 € TTC (au lieu de 1 099 €). Sur commande, envois à partir du 5 janvier 2027. https://www.alliancemotoculture19.com/husqvarna-ussac-brive.html — Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
 Pas encore : 435 II et 440 II (notre prix site est plus haut que la promo Husqvarna).
+
+## Contrôle de nuit 27/12 — 30/12 → 05/01
+Programmé dans Metricool : 30/12 EGO souffleur, 31/12 batterie EGO, 01/01 bonne année, 02/01 cisaille EGO, 03/01 pièces TGB (lien Alliance + Bourse aux Affaires), 05/01 réouverture ISEKI / EGO.
+Trou : lundi 04/01. Proposition : « Révision robot 2027 » avec le visuel 2027-01-14_revision-robot-husqvarna.jpg (162 € TTC avant le 31/12/2027, 179 € ensuite, robot très sale + 20 €, RDV https://erp-kerix.com/rdv/). Le 14/01 passe alors à un visuel ISEKI.
+À programmer au prochain passage de Franck (Metricool demande son accord). Vidéo : pas encore faite.
