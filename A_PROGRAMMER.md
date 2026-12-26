@@ -255,3 +255,9 @@ Fin commune : 📍 14 av. de la Gare, 19270 Ussac · 📞 05 55 92 29 68 · 🌐
 - Pièces TGB : « vues éclatées et prix en ligne, 5 000+ références, envoi partout en France » → https://www.alliancemotoculture19.com/pieces-tgb/
 - ECHO : tronçonneuses / élagueuses en stock, prix Kerix du jour ; AUCUNE mention de frais de port ECHO (réponse ECHO attendue).
 - Aucune remise annoncée sans décision de Franck notée.
+
+## Annonces forums / groupes quad — semaine du 28/12 (à poster depuis le compte de Franck ; stock Kerix lu le 18/12, à relire)
+1. Selle monoplace TGB (n° moulé 512323) : 181,20 € — 4 en stock.
+2. Régulateur de tension 6 SCR quad TGB : 186 € — 2 en stock.
+Texte : pièce d'origine, envoi ou retrait à Ussac (près de Brive) · 🌐 https://www.alliancemotoculture19.com/pieces-tgb/ · 👉 www.bourseauxaffaires.fr · 📞 05 55 92 29 68.
+(Je n'ai aucun compte forum : ces annonces sont prêtes à coller.)
