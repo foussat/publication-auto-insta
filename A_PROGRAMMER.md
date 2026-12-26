@@ -261,3 +261,21 @@ Fin commune : 📍 14 av. de la Gare, 19270 Ussac · 📞 05 55 92 29 68 · 🌐
 2. Régulateur de tension 6 SCR quad TGB : 186 € — 2 en stock.
 Texte : pièce d'origine, envoi ou retrait à Ussac (près de Brive) · 🌐 https://www.alliancemotoculture19.com/pieces-tgb/ · 👉 www.bourseauxaffaires.fr · 📞 05 55 92 29 68.
 (Je n'ai aucun compte forum : ces annonces sont prêtes à coller.)
+
+## Post Husqvarna « élagage / souffleur » — à publier avant le 31/12 (relevé du Bureau 26/12)
+Prix relus sur alliancemotoculture19.com le 26/12 à 9 h 20 : T435 dès 399 € TTC, 580BTS 949 € TTC. Kerix : aucune fiche → « sur commande ».
+Ne PAS utiliser offres_husqvarna_2026-12-09.jpg (R6V / R4 réservés à husqvarna.com). Visuel à faire (charte Alliance).
+
+Instagram / Facebook :
+Motoculture Brive (19100) : élagueuse et souffleur Husqvarna à prix Alliance 🌳
+🔸 Élagueuse Husqvarna T435 : à partir de 399 € TTC (au lieu de 549 €)
+🔸 Souffleur à dos Husqvarna 580BTS : 949 € TTC (au lieu de 1 099 €)
+Machines sur commande. Le magasin est en congés : commandes ouvertes, envois à partir du mardi 5 janvier 2027.
+🛒 https://www.alliancemotoculture19.com
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Husqvarna #Brive #Ussac #Donzenac #Objat #Correze #Dordogne #Lot
+
+Google (sans téléphone ni hashtags, bouton « En savoir plus » → page Husqvarna du site) :
+Motoculture Brive : élagueuse Husqvarna T435 à partir de 399 € TTC (au lieu de 549 €) et souffleur à dos 580BTS à 949 € TTC (au lieu de 1 099 €). Sur commande, envois à partir du 5 janvier 2027. https://www.alliancemotoculture19.com/husqvarna-ussac-brive.html — Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+Pas encore : 435 II et 440 II (notre prix site est plus haut que la promo Husqvarna).
