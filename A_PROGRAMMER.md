@@ -283,4 +283,4 @@ Pas encore : 435 II et 440 II (notre prix site est plus haut que la promo Husqva
 ## Contrôle de nuit 27/12 — 30/12 → 05/01
 Programmé dans Metricool : 30/12 EGO souffleur, 31/12 batterie EGO, 01/01 bonne année, 02/01 cisaille EGO, 03/01 pièces TGB (lien Alliance + Bourse aux Affaires), 05/01 réouverture ISEKI / EGO.
 Trou : lundi 04/01. Proposition : « Révision robot 2027 » avec le visuel 2027-01-14_revision-robot-husqvarna.jpg (162 € TTC avant le 31/12/2027, 179 € ensuite, robot très sale + 20 €, RDV https://erp-kerix.com/rdv/). Le 14/01 passe alors à un visuel ISEKI.
-À programmer au prochain passage de Franck (Metricool demande son accord). Vidéo : pas encore faite.
+04/01 PROGRAMMÉ 27/12 (accord Metricool donné) : lundi 18 h, FB + IG, id 487885027. Vidéo : pas encore faite.
