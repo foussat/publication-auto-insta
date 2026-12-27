@@ -379,7 +379,7 @@ Rien n'est programmé dans Metricool à ce stade.
 
 | Date | Machine | Réf. Kerix | Fichier |
 |---|---|---|---|
-| Lun. 28/12 17 h 30 | TGB Farm 600 EPS | FARM600 | stock_FARM600.jpg |
+| Lun. 28/12 17 h 30 | TGB Farm 600 EPS | FARM600 | stock_FARM600.jpg — PROGRAMMÉ id 488721933 |
 | Mar. 29/12 17 h 30 | Cub Cadet Z3 127S | Z3127S | stock_Z3127S.jpg |
 | Mer. 30/12 17 h 30 | Cub Cadet Z2 117S | Z2117S | stock_Z2117S.jpg |
 | Jeu. 31/12 17 h 30 | Husqvarna R 214TC Combi 103 | R214TC103 2026 | stock_R214TC103.jpg |
@@ -573,3 +573,6 @@ Machines en stock écartées (27/12) :
 - Weibang WB536SKV/M et WB537SHV : correspondance avec la gamme Weibang du site pas sûre → pas de visuel.
 - Bahco BCL135 / BCL141 : vendues en pack (offre Franck 24/11), pas au détail.
 - Hors machines : batteries, chargeurs, abris, kits GPS, remorques, moteurs et pièces d'occasion.
+
+## Avis Google (Franck 27/12)
+« On a déjà la fiche au comptoir avec l'avis Google. Ça ne fonctionne pas, les gens ne l'utilisent pas. » → affiche_avis_google NON utilisée. Piste : lien d'avis envoyé par mail au client après chaque sortie d'atelier (mail montré à Franck avant tout envoi). Jamais de cadeau contre un avis.
