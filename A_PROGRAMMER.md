@@ -284,3 +284,53 @@ Pas encore : 435 II et 440 II (notre prix site est plus haut que la promo Husqva
 Programmé dans Metricool : 30/12 EGO souffleur, 31/12 batterie EGO, 01/01 bonne année, 02/01 cisaille EGO, 03/01 pièces TGB (lien Alliance + Bourse aux Affaires), 05/01 réouverture ISEKI / EGO.
 Trou : lundi 04/01. Proposition : « Révision robot 2027 » avec le visuel 2027-01-14_revision-robot-husqvarna.jpg (162 € TTC avant le 31/12/2027, 179 € ensuite, robot très sale + 20 €, RDV https://erp-kerix.com/rdv/). Le 14/01 passe alors à un visuel ISEKI.
 04/01 PROGRAMMÉ 27/12 (accord Metricool donné) : lundi 18 h, FB + IG, id 487885027. Vidéo : pas encore faite.
+
+## Plan abonnés Instagram (Franck 27/12)
+Objectif : plus d'abonnés sur @alliance_motoculture19_ussac (438 au 29/11). Les Reels se finissent sur 2 s « Abonnez-vous @alliance_motoculture19_ussac ». Musique CC0 : voir MUSIQUE_LICENCES.md.
+
+### 3 Reels prêts (1080×1920, 13 s, H.264 + AAC)
+1. reel_husqvarna_2026-12-27.mp4 — visuel husqvarna_t435_580bts_2026-12-26.jpg
+2. reel_revision_robot_2026-12-27.mp4 — visuel 2027-01-14_revision-robot-husqvarna.jpg
+3. reel_tgb_2026-12-27.mp4 — visuel 2027-01-06_pieces-tgb-reference.jpg
+
+### Dates proposées (Reel Instagram + Facebook, lieu Ussac ou Brive)
+- Lundi 28/12, 18 h : Reel Husqvarna (le post photo du 29/12, id 487121263, reste programmé : la vidéo le précède d'un jour).
+- Jeudi 31/12, 18 h : Reel révision robot.
+- Samedi 02/01, 11 h : Reel pièces TGB (le post photo TGB du 03/01 est déjà programmé : garder les deux ou décaler le Reel au 06/01).
+Rien n'est programmé : à mettre dans Metricool après accord.
+
+### Légende 1 — Reel Husqvarna (lundi 28/12)
+Motoculture à Donzenac et Brive : élagueuse et souffleur Husqvarna à prix Alliance 🌳
+🔸 Élagueuse T435 : à partir de 399,00 € TTC (au lieu de 549,00 €)
+🔸 Souffleur à dos 580BTS : 949,00 € TTC (au lieu de 1 099,00 €)
+Sur commande, on vous prévient à l'arrivée. Commandes ouvertes, envois à partir du 5 janvier.
+🛒 https://www.alliancemotoculture19.com
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+📲 Abonnez-vous à @alliance_motoculture19_ussac pour ne rater aucune offre.
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Husqvarna #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle
+
+### Légende 2 — Reel révision robot (jeudi 31/12)
+Motoculture à Ussac : la révision d'hiver de votre robot Husqvarna 🤖
+✅ Nettoyage complet, joints et lames
+✅ Mise à jour et contrôle des composants
+📅 Réservation en ligne : https://erp-kerix.com/rdv/
+🌐 https://www.alliancemotoculture19.com
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+📲 Abonnez-vous à @alliance_motoculture19_ussac : conseils d'atelier chaque semaine.
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #Automower #robottondeuse #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle
+(Le visuel n'affiche pas de prix : la légende n'en met pas.)
+
+### Légende 3 — Reel pièces TGB (samedi 02/01)
+Motoculture à Brive : pièces quad TGB d'origine 🏍️
+Variateur, carter moteur, culasse, accessoires : trouvez votre pièce sur la vue éclatée. Blade, Target, Farm, Landmax : chaque modèle a sa page sur notre site.
+Repérez le numéro, on s'occupe du reste.
+🔧 https://www.alliancemotoculture19.com/pieces-tgb/
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+📲 Abonnez-vous à @alliance_motoculture19_ussac.
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #quad #TGB #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle
+
+### Affiche comptoir à imprimer
+affiche_instagram_qr.pdf (A4) / affiche_instagram_qr.png : « Suivez-nous sur Instagram », QR code vers https://www.instagram.com/alliance_motoculture19_ussac/ (décodé et vérifié le 27/12), adresse, téléphone, sites. À imprimer et poser au comptoir et sur la porte de l'atelier.
