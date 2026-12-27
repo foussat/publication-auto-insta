@@ -334,3 +334,38 @@ Repérez le numéro, on s'occupe du reste.
 
 ### Affiche comptoir à imprimer
 affiche_instagram_qr.pdf (A4) / affiche_instagram_qr.png : « Suivez-nous sur Instagram », QR code vers https://www.instagram.com/alliance_motoculture19_ussac/ (décodé et vérifié le 27/12), adresse, téléphone, sites. À imprimer et poser au comptoir et sur la porte de l'atelier.
+
+## Jeu cisaille EGO + avis (Franck 27/12)
+Règle : le jeu et les avis Google restent SÉPARÉS (loi française + règles Google : jamais de cadeau en échange d'un avis). Le jeu ne parle jamais d'avis ; l'affiche avis ne parle jamais du jeu.
+
+### Fichiers
+- Règlement : REGLEMENT_JEU_CISAILLE_EGO_2027.md (à imprimer et garder au comptoir).
+- Visuel du jeu : jeu_cisaille_ego_2027.jpg (1080×1350, charte EGO + plaque Alliance).
+- Affiche comptoir avis : affiche_avis_google.pdf (A4) / affiche_avis_google.png — QR vers la page d'avis Google du magasin (décodé et vérifié le 27/12, PNG et PDF).
+- Script : dépôt kerix, livraisons/visuels-janvier-2027/jeu_2712.py (réutilise fabrique.py).
+
+### Calendrier
+- Mardi 05/01, 11 h (réouverture) : publication du jeu, Instagram + Facebook, lieu Ussac, visuel jeu_cisaille_ego_2027.jpg.
+- Mercredi 20/01 : rappel « plus que 11 jours » (story + post, même visuel).
+- Lundi 01/02 : tirage au sort parmi les participations valables, contact du gagnant en message privé, vérification de la fiche client dans Kerix, retrait au magasin. Sans réponse sous 7 jours ou pas client : nouveau tirage.
+
+### Légende du jeu (Instagram + Facebook)
+Motoculture à Ussac (Brive) : jeu concours réservé à nos clients 🎁
+À gagner : une cisaille à batterie EGO CHT2001E (batterie et chargeur fournis, valeur 99 €).
+Pour participer, du 5 au 31 janvier :
+1️⃣ Être client du magasin (fiche client après un achat ou un passage à l'atelier)
+2️⃣ S'abonner à @alliance_motoculture19_ussac
+3️⃣ Commenter cette publication avec votre nom et votre commune
+4️⃣ Partager cette publication en story
+5️⃣ Identifier 3 amis en commentaire
+🎲 Tirage au sort le 1er février. Le gagnant est contacté en message privé par notre compte, et retire son lot au magasin.
+Jeu gratuit, règlement complet en magasin. Ce jeu n'est ni organisé, ni parrainé, ni géré par Instagram ou Meta.
+🌐 https://www.alliancemotoculture19.com
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#jeuconcours #EGO #motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle
+
+### Avis Google (séparé du jeu)
+- Affiche affiche_avis_google.pdf au comptoir (et à l'atelier).
+- Jean-Pierre demande un avis à la fin de chaque vente ou réparation, sans rien offrir en échange.
+- Le lien d'avis est déjà dans le mail de facture Kerix.
