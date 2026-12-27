@@ -369,3 +369,207 @@ Jeu gratuit, règlement complet en magasin. Ce jeu n'est ni organisé, ni parrai
 - Affiche affiche_avis_google.pdf au comptoir (et à l'atelier).
 - Jean-Pierre demande un avis à la fin de chaque vente ou réparation, sans rien offrir en échange.
 - Le lien d'avis est déjà dans le mail de facture Kerix.
+
+## Machines en stock (Franck 27/12)
+
+Mots de Franck (27/12) : « Toutes les machines qui ont du stock tu peux les mettre en publication ».
+Instagram + Facebook, **17 h 30**, en plus des posts déjà programmés. Lieu : Ussac ou Brive. Visuels : script kerix livraisons/visuels-janvier-2027/stock_2712.py.
+Prix TTC et stock relus dans Kerix le 27/12/2026 (stock > 0 pour chaque machine). **Prix et stock à relire dans Kerix la veille de chaque post** : machine vendue = post retiré.
+Rien n'est programmé dans Metricool à ce stade.
+
+| Date | Machine | Réf. Kerix | Fichier |
+|---|---|---|---|
+| Lun. 28/12 17 h 30 | TGB Farm 600 EPS | FARM600 | stock_FARM600.jpg |
+| Mar. 29/12 17 h 30 | Cub Cadet Z3 127S | Z3127S | stock_Z3127S.jpg |
+| Mer. 30/12 17 h 30 | Cub Cadet Z2 117S | Z2117S | stock_Z2117S.jpg |
+| Jeu. 31/12 17 h 30 | Husqvarna R 214TC Combi 103 | R214TC103 2026 | stock_R214TC103.jpg |
+| Ven. 01/01 17 h 30 | Husqvarna TC 114 | TC114 | stock_TC114.jpg |
+| Sam. 02/01 17 h 30 | ECHO PB-9010T | PB-9010T | stock_PB-9010T.jpg |
+| Dim. 03/01 17 h 30 | ISEKI MB1925L | MB1925L | stock_MB1925L.jpg |
+| Lun. 04/01 17 h 30 | ISEKI MB440L | MB440L | stock_MB440L.jpg |
+| Mar. 05/01 17 h 30 | Husqvarna R 214C Combi 94 | R214C94 | stock_R214C94.jpg |
+| Mer. 06/01 17 h 30 | Husqvarna 322iHD60 | 322IHD60-NUE | stock_322IHD60.jpg |
+| Jeu. 07/01 17 h 30 | STIHL BG 86 | BG86 | stock_BG86.jpg |
+| Ven. 08/01 17 h 30 | Husqvarna K 770 | K770-14 | stock_K770-14.jpg |
+
+Points à régler avant publication :
+- 02/01 ECHO PB-9010T : 827,00 € = prix du site (décision Franck 26/12 : moins cher de France − 2 €), mais le prix magasin Kerix est encore à 1 125,00 € → à aligner dans Kerix avant le 02/01, sinon reporter le post.
+- 28/12 Farm 600 : l'offre finit le 03/01, magasin fermé jusqu'au 05/01 → réservation par téléphone / message / site.
+- MB1925L et MB440L : aussi au calendrier (08/03 et 15/02) ; demande du Bureau 27/12 → publiées ici aussi.
+
+### Lun. 28/12 — TGB Farm 600 EPS (stock_FARM600.jpg)
+Prix et stock à relire dans Kerix la veille.
+```
+Motoculture à Brive : le quad TGB Farm 600 EPS 🏍️
+600 cm³, homologué route T3, benne arrière : pour travailler la semaine et se balader le dimanche.
+🔥 OFFRE jusqu'au 03/01 : 8 990,00 € TTC au lieu de 9 990,00 €
+✅ Disponible au magasin à Ussac
+📅 Le magasin rouvre le mardi 5 janvier.
+🛒 https://www.alliancemotoculture19.com/produit/tgb-farm-600cc-eps-vert.html
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle #Dordogne #Lot #TGB #quad
+```
+
+### Mar. 29/12 — Cub Cadet Z3 127S (stock_Z3127S.jpg)
+Prix et stock à relire dans Kerix la veille.
+```
+Motoculture à Ussac : la tondeuse zero turn Cub Cadet Z3 127S 🌱
+Zero turn à volant, coupe de 127 cm : la vitesse d'un zero turn, la conduite d'une autoportée.
+💶 8 299,00 € TTC
+✅ Disponible au magasin à Ussac
+📅 Le magasin rouvre le mardi 5 janvier.
+🛒 https://www.alliancemotoculture19.com/produit/cub-cadet-z3-127s.html
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle #Dordogne #Lot #CubCadet #zeroturn
+```
+
+### Mer. 30/12 — Cub Cadet Z2 117S (stock_Z2117S.jpg)
+Prix et stock à relire dans Kerix la veille.
+```
+Motoculture à Donzenac : la tondeuse zero turn Cub Cadet Z2 117S 🌱
+Zero turn à volant, coupe de 117 cm, pour tondre vite les grands terrains.
+💶 7 499,00 € TTC
+✅ Disponible au magasin à Ussac
+📅 Le magasin rouvre le mardi 5 janvier.
+🛒 https://www.alliancemotoculture19.com/produit/cub-cadet-z2-117s.html
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle #Dordogne #Lot #CubCadet #zeroturn
+```
+
+### Jeu. 31/12 — Husqvarna R 214TC Combi 103 (stock_R214TC103.jpg)
+Prix et stock à relire dans Kerix la veille.
+```
+Motoculture à Objat : le Rider Husqvarna R 214TC Combi 103 🚜
+Coupe frontale, plateau Combi 103 cm inclus : il passe sous les arbustes et le long des bordures.
+💶 4 999,00 € TTC
+✅ Disponible au magasin à Ussac
+📅 Le magasin rouvre le mardi 5 janvier.
+🛒 https://www.alliancemotoculture19.com/produit/husqvarna-tondeuse-autoportee-r-214tc-103.html
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle #Dordogne #Lot #Husqvarna #rider
+```
+
+### Ven. 01/01 — Husqvarna TC 114 (stock_TC114.jpg)
+Prix et stock à relire dans Kerix la veille.
+```
+Motoculture à Cosnac : l'autoportée Husqvarna TC 114 avec bac 🚜
+Tracteur de pelouse avec bac de ramassage, pour une pelouse nette sans ratisser.
+💶 3 349,00 € TTC
+✅ Disponible au magasin à Ussac
+📅 Le magasin rouvre le mardi 5 janvier.
+🛒 https://www.alliancemotoculture19.com/produit/husqvarna-tondeuse-autoportee-tc-114.html
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle #Dordogne #Lot #Husqvarna #autoportee
+```
+
+### Sam. 02/01 — ECHO PB-9010T (stock_PB-9010T.jpg)
+Prix et stock à relire dans Kerix la veille.
+```
+Motoculture à Malemort : le souffleur à dos ECHO PB-9010T 🍂
+Souffleur à dos thermique professionnel, pour les grandes surfaces et les feuilles mouillées.
+💶 827,00 € TTC
+✅ Disponible au magasin à Ussac
+📅 Le magasin rouvre le mardi 5 janvier.
+🛒 https://www.alliancemotoculture19.com/pieces-echo-pb-9010t.html
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle #Dordogne #Lot #ECHO #souffleur
+```
+
+### Dim. 03/01 — ISEKI MB1925L (stock_MB1925L.jpg)
+Prix et stock à relire dans Kerix la veille.
+```
+Motoculture à Allassac : la motobineuse ISEKI MB1925L 🌾
+Pour préparer le potager et les grandes parcelles au printemps.
+💶 798,90 € TTC
+✅ Disponible au magasin à Ussac
+📅 Le magasin rouvre le mardi 5 janvier.
+🛒 https://www.alliancemotoculture19.com/produit/motobineuse-iseki-mb1925l.html
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle #Dordogne #Lot #ISEKI #motobineuse #potager
+```
+
+### Lun. 04/01 — ISEKI MB440L (stock_MB440L.jpg)
+Prix et stock à relire dans Kerix la veille.
+```
+Motoculture à Juillac : la motobineuse ISEKI MB440L 🌾
+Légère et maniable, pour le potager familial.
+💶 479,00 € TTC
+✅ Disponible au magasin à Ussac
+📅 Le magasin rouvre le mardi 5 janvier.
+🛒 https://www.alliancemotoculture19.com/produit/motobineuse-iseki-mb440l.html
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle #Dordogne #Lot #ISEKI #motobineuse #potager
+```
+
+### Mar. 05/01 — Husqvarna R 214C Combi 94 (stock_R214C94.jpg)
+Prix et stock à relire dans Kerix la veille.
+```
+Motoculture à Tulle : le Rider Husqvarna R 214C Combi 94 🚜
+Coupe frontale, plateau Combi 94 cm : maniable dans les jardins avec massifs et arbres.
+💶 4 399,00 € TTC
+✅ Disponible au magasin à Ussac
+📅 Le magasin rouvre le mardi 5 janvier.
+🛒 https://www.alliancemotoculture19.com/produit/husqvarna-tondeuse-autoportee-r-214c.html
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle #Dordogne #Lot #Husqvarna #rider
+```
+
+### Mer. 06/01 — Husqvarna 322iHD60 (stock_322IHD60.jpg)
+Prix et stock à relire dans Kerix la veille.
+```
+Motoculture à Terrasson : le taille-haie à batterie Husqvarna 322iHD60 ✂️
+Lame de 60 cm. Vendu nu (sans batterie ni chargeur).
+💶 429,00 € TTC
+✅ Disponible au magasin à Ussac
+🕘 Ouvert du lundi au samedi, 9h-12h / 14h-17h.
+🛒 https://www.alliancemotoculture19.com/produit/husqvarna-debroussailleuse-322ihd60.html
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle #Dordogne #Lot #Husqvarna #taillehaie
+```
+
+### Jeu. 07/01 — STIHL BG 86 (stock_BG86.jpg)
+Prix et stock à relire dans Kerix la veille.
+```
+Motoculture à Sarlat : le souffleur STIHL BG 86 🍂
+Souffleur à main thermique puissant, pour l'herbe et les feuilles des grands terrains.
+💶 350,00 € TTC
+✅ Disponible au magasin à Ussac
+🕘 Ouvert du lundi au samedi, 9h-12h / 14h-17h.
+🛒 https://www.alliancemotoculture19.com/produit/souffleur-stihl-bg-86.html
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle #Dordogne #Lot #STIHL #souffleur
+```
+
+### Ven. 08/01 — Husqvarna K 770 (stock_K770-14.jpg)
+Prix et stock à relire dans Kerix la veille.
+```
+Motoculture à Souillac : la découpeuse thermique Husqvarna K 770 🧱
+Disque de 350 mm, pour le béton, la pierre et le métal.
+💶 1 599,00 € TTC
+✅ Disponible au magasin à Ussac
+🕘 Ouvert du lundi au samedi, 9h-12h / 14h-17h.
+🛒 https://www.alliancemotoculture19.com
+📍 14 avenue de la Gare, 19270 Ussac · 📞 05 55 92 29 68
+👉 Suivez-nous sur Bourse aux Affaires : https://www.bourseauxaffaires.fr
+#motoculture #motocultureBrive #Correze #Ussac #Brive #Malemort #Objat #Donzenac #Juillac #Tulle #Dordogne #Lot #Husqvarna #decoupeuse #BTP
+```
+Machines en stock écartées (27/12) :
+- Jonsered LT2317CMA2 occasion (OCC25055, 1 990 €) : pas de photo sûre du modèle → pas de visuel (photo réelle de la machine à prendre au magasin).
+- Prix contradictoires (PRIX_CONTRADICTOIRES_2712 et/ou prix du site ≠ Kerix) : robots Husqvarna, 545RX, 585, 120iB, 120iBV (site 369 / Kerix 359), 325iB (site 319 / Kerix 349), Aspire B8X-P4A (site 139 / Kerix 249), Solo 750P (site 813,60 / Kerix 899), tout ECHO en stock sauf PB-9010T, DB520L, BCL235, ST1511E-T.
+- Déjà au calendrier ou programmées : AM305, AM405X, AM430X NERA, SRA950FA, OCC92, HC2020, PB2520, LM1702E-SP, PPCX1000, WDV0900E, CHT2001E, HT2411E, HT2600E, LB6151E, ST1301E, ST1401E, RCBE80-EVO, CS-2511TES.
+- Sans prix (0 ou 1 €), location (OCC25056, OCC25057), vendues pour pièces, accidentée (OCC65).
+- Occasions sans photo du modèle (seulement des photos de plaque) : autoportées Cub Cadet, Husqvarna, Kubota, GGP, Stiga, MTD, Jonsered 15,5 ch, Bison, Kiva, Polaris, Méhari, petits matériels → photo réelle au magasin à faire.
+- Weibang WB536SKV/M et WB537SHV : correspondance avec la gamme Weibang du site pas sûre → pas de visuel.
+- Bahco BCL135 / BCL141 : vendues en pack (offre Franck 24/11), pas au détail.
+- Hors machines : batteries, chargeurs, abris, kits GPS, remorques, moteurs et pièces d'occasion.
