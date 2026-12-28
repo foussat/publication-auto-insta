@@ -576,3 +576,6 @@ Machines en stock écartées (27/12) :
 
 ## Avis Google (Franck 27/12)
 « On a déjà la fiche au comptoir avec l'avis Google. Ça ne fonctionne pas, les gens ne l'utilisent pas. » → affiche_avis_google NON utilisée. Piste : lien d'avis envoyé par mail au client après chaque sortie d'atelier (mail montré à Franck avant tout envoi). Jamais de cadeau contre un avis.
+
+## Tronçonneuse Husqvarna 435 II — offre jusqu'au 31/12 (relevé Bureau 28/12)
+Prix lu sur le site le 28/12 : 447 € TTC au lieu de 549 € (539 € le 01/01). Kerix : pas de fiche → sur commande. Visuel : husqvarna_435II_2026-12-28.jpg. À publier le mer. 30/12 18 h au plus tard (jamais après le 31/12).
