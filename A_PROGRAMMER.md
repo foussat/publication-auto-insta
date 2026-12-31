@@ -579,3 +579,11 @@ Machines en stock écartées (27/12) :
 
 ## Tronçonneuse Husqvarna 435 II — offre jusqu'au 31/12 (relevé Bureau 28/12)
 Prix lu sur le site le 28/12 : 447 € TTC au lieu de 549 € (539 € le 01/01). Kerix : pas de fiche → sur commande. Visuel : husqvarna_435II_2026-12-28.jpg. À publier le mer. 30/12 18 h au plus tard (jamais après le 31/12).
+
+## Contrôle 31/12 (relevé offres du Bureau)
+- Posts programmés du 01/01 au 15/01 relus dans Metricool : aucun n'annonce une offre qui finit le 31/12 (EGO, STIHL, Husqvarna). OK.
+- Husqvarna 435 II (447 €) : jamais programmé (accord Metricool non donné), offre finie ce soir → ABANDONNÉ. Ne plus utiliser husqvarna_435II_2026-12-28.jpg.
+- T435 / 580BTS : plus aucun post après le 31/12.
+- ECHO PB-9010T (02/01) : Kerix encore à 1 125 € ≠ site 827 € → REPORTÉ tant que Kerix n'est pas aligné.
+- Farm 600 à 8 990 € : offre jusqu'au 03/01 seulement ; aucun post à ce prix après.
+- STIHL BG 86 (07/01, non programmé) : visuel sans offre, prix Kerix 350 € — relire avant.
