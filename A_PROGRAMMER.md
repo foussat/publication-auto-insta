@@ -594,3 +594,7 @@ Prix lu sur le site le 28/12 : 447 € TTC au lieu de 549 € (539 € le 01/01)
 - 03/01 pièces TGB : aucun prix ni stock cité. OK.
 - 04/01 révision robot : forfait 162 € / 179 € (site/rdv, campagne 2027), pas un article Kerix. OK.
 Aucune correction nécessaire.
+
+## Contrôle 01/01 11 h 30 — date de réouverture + Instagram déconnecté
+- « dès le lundi 4 janvier » : introuvable dans les posts Metricool (texte et visuel de la Bonne année relus). Les 6 posts du 31/12 au 05/01 disent tous « mardi 5 janvier ». Si ce texte est paru ailleurs (fiche Google, publication directe Facebook hors Metricool), je ne le vois pas avec mes outils.
+- Instagram déconnecté de Metricool (mail du 01/01 10 h 03, relayé par le Bureau) : Franck doit le reconnecter. Posts Instagram qui ne partiront pas tant que ce n'est pas fait (Facebook part normalement) : 01/01 Bonne année, 02/01 cisaille EGO, 03/01 pièces TGB, 04/01 révision robot, 05/01 réouverture. Textes déjà justes (mardi 5 janvier) : à republier tels quels sur Instagram après reconnexion.
