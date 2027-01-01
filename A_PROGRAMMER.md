@@ -587,3 +587,10 @@ Prix lu sur le site le 28/12 : 447 € TTC au lieu de 549 € (539 € le 01/01)
 - ECHO PB-9010T (02/01) : Kerix encore à 1 125 € ≠ site 827 € → REPORTÉ tant que Kerix n'est pas aligné.
 - Farm 600 à 8 990 € : offre jusqu'au 03/01 seulement ; aucun post à ce prix après.
 - STIHL BG 86 (07/01, non programmé) : visuel sans offre, prix Kerix 350 € — relire avant.
+
+## Contrôle Kerix 01/01 0 h 30 (posts programmés 01/01 → 04/01, lecture seule)
+- 01/01 bonne année : aucun article, aucun prix. OK.
+- 02/01 cisaille EGO CHT2001E : texte « 99 € TTC, 3 en stock » — Kerix CHT2001E : 99,00 € TTC, stock 3. OK.
+- 03/01 pièces TGB : aucun prix ni stock cité. OK.
+- 04/01 révision robot : forfait 162 € / 179 € (site/rdv, campagne 2027), pas un article Kerix. OK.
+Aucune correction nécessaire.
