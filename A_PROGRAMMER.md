@@ -150,7 +150,7 @@ Seulement 2 machines, jusqu'au 22 décembre.
 ## Pack BAHCO à saisir (Franck, 24/11/2026)
 Compté à l'inventaire du 23/11 (2016, 43,2 V, 1 de chaque) : tronçonneuse sur perche télescopique BCL135 + bineuse sarcleuse BCL141 + batterie dorsale lithium 1000 Wh BCL1B10.
 Prix : PACK 1 990 € TTC « à saisir » (prix normal 2 742,50 € TTC). Arguments de Franck : perche télescopique, matériel professionnel durable, batterie dorsale qui se branche aussi sur les autres accessoires Bahco.
-(Note : 1 990 € TTC = 1 658 € HT, sous le prix d'achat total 1 890 € HT : déstockage voulu par Franck.)
+(Offre exceptionnelle voulue par Franck.)
 Photos : à prendre par Franck au magasin.
 
 | Date | Heure | Visuel | Sujet |
@@ -585,7 +585,7 @@ Prix lu sur le site le 28/12 : 447 € TTC au lieu de 549 € (539 € le 01/01)
 - Husqvarna 435 II (447 €) : jamais programmé (accord Metricool non donné), offre finie ce soir → ABANDONNÉ. Ne plus utiliser husqvarna_435II_2026-12-28.jpg.
 - T435 / 580BTS : plus aucun post après le 31/12.
 - ECHO PB-9010T (02/01) : Kerix encore à 1 125 € ≠ site 827 € → REPORTÉ tant que Kerix n'est pas aligné.
-- Farm 600 à 8 990 € : offre jusqu'au 03/01 seulement ; aucun post à ce prix après.
+- Farm 600 à 8 990 € : offre PROLONGÉE jusqu'au 31/01/2027, titre « Offre exceptionnelle » (Franck 01/01, via le Bureau).
 - STIHL BG 86 (07/01, non programmé) : visuel sans offre, prix Kerix 350 € — relire avant.
 
 ## Contrôle Kerix 01/01 0 h 30 (posts programmés 01/01 → 04/01, lecture seule)
@@ -599,3 +599,8 @@ Aucune correction nécessaire.
 - « dès le lundi 4 janvier » : introuvable dans les posts Metricool (texte et visuel de la Bonne année relus). Les 6 posts du 31/12 au 05/01 disent tous « mardi 5 janvier ». Si ce texte est paru ailleurs (fiche Google, publication directe Facebook hors Metricool), je ne le vois pas avec mes outils.
 - Instagram déconnecté de Metricool (mail du 01/01 10 h 03, relayé par le Bureau) : Franck doit le reconnecter. Posts Instagram qui ne partiront pas tant que ce n'est pas fait (Facebook part normalement) : 01/01 Bonne année, 02/01 cisaille EGO, 03/01 pièces TGB, 04/01 révision robot, 05/01 réouverture. Textes déjà justes (mardi 5 janvier) : à republier tels quels sur Instagram après reconnexion.
 - MAJ 01/01 12 h 25 : la Bonne année est PARUE à 12 h sur Facebook ET Instagram (Metricool : PUBLISHED), avec « mardi 5 janvier ». Instagram fonctionne donc de nouveau. Rien à republier.
+
+## Décision Franck 01/01 (via le Bureau)
+« Je déteste le mot déstockage, tu mets Offre exceptionnel » → le mot « déstockage » est banni ; toujours « Offre exceptionnelle ». Farm 600 à 8 990 € prolongé jusqu'au 31/01/2027 sous ce titre.
+Contrôle : aucun post programmé dans Metricool ne contient « déstockage » ni ne parle du Farm 600 (le post Farm 600 est paru le 28/12). Visuel Farm 600 refait : stock_FARM600_0101.jpg.
+- Attention : Kerix FARM600 affiche 9 990 € (champ prix) au 01/01 13 h 50 ; post à 8 990 € seulement quand l'offre est enregistrée dans Kerix / au comptoir (§46).
